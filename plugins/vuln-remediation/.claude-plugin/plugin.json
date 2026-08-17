@@ -1,0 +1,5 @@
+{
+  "name": "vuln-remediation",
+  "description": "fix-vuln: batch-remediate Dependabot/CVE/scanner findings in a Java service into the fewest PRs. test-coverage: discover every test mechanism a repo wires up, run them, and report coverage gaps against the diff.",
+  "version": "1.0.0"
+}

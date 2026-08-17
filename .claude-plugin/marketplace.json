@@ -1,0 +1,16 @@
+{
+  "name": "simeon-ai-automations",
+  "metadata": {
+    "description": "Claude Code automations for Java service vulnerability remediation and deep test verification"
+  },
+  "owner": {
+    "name": "simeonthomas238"
+  },
+  "plugins": [
+    {
+      "name": "vuln-remediation",
+      "source": "./plugins/vuln-remediation",
+      "description": "fix-vuln: batch-remediate Dependabot/CVE/scanner findings in a Java service into the fewest PRs. test-coverage: discover every test mechanism a repo wires up, run them, and report coverage gaps against the diff."
+    }
+  ]
+}
