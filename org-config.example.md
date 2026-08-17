@@ -8,19 +8,19 @@ Keep the real values here, on your machine. This file is deliberately not commit
 
 | Token | What it is | Example |
 |---|---|---|
-| `{{ARTIFACT_REPO_BASE}}` | Base URL of your Maven proxy, up to and including the repo path. The skill appends `<group-slashed>/<artifact>/<version>/<artifact>-<version>.jar` and checks for a `200`. | `https://nexus.example.com/repository/maven-central` |
+| `{{ARTIFACT_REPO_BASE}}` | Base URL of your Maven proxy, up to and including the repo path. The skill appends `<group-slashed>/<artifact>/<version>/<artifact>-<version>.jar` and checks for a `200`. | `https://artifacts.example.com/repository/maven-central` |
 | `{{CONTAINER_REGISTRY}}` | Registry + namespace your service base images come from. | `registry.example.com/platform` |
 | `{{GITHUB_ORGS}}` | Every GitHub org your services can live in, comma-separated. Used when a repo lookup misses. | `example-core, example-platform` |
 | `{{PLATFORM_BOM_REPO}}` | Local checkout path of the shared platform BOM/parent whose bump usually fixes transitive CVEs. | `~/dev/example/platform-bom` |
 | `{{PLATFORM_PACKAGE_PREFIX}}` | Java package prefix(es) of that platform, for grepping usages before a major bump. | `com.example.platform` |
 | `{{EVENT_SCHEMA_ARTIFACT}}` | Companion generated-code artifact the platform BOM is compiled against and that must move with it. | `events-schema-protobuf` |
-| `{{BASE_IMAGES_REPO}}` | Local checkout path of the repo that builds your JRE/base images. | `~/dev/example/jre-base-images` |
-| `{{DEPLOY_CONFIG_REPO}}` | Local checkout path of the GitOps repo holding per-environment image tags. | `~/dev/example/k8s-app-configs` |
+| `{{BASE_IMAGES_REPO}}` | Local checkout path of the repo that builds your JRE/base images. | `~/dev/example/base-images` |
+| `{{DEPLOY_CONFIG_REPO}}` | Local checkout path of the GitOps repo holding per-environment image tags. | `~/dev/example/deploy-config` |
 | `{{ARGOCD_SERVERS}}` | ArgoCD server hostname(s), one per partition. | `argocd.example.com` |
 | `{{VULN_EPIC}}` | Jira epic key that parents one vuln ticket per service. `unset` if you don't run one. | `SEC-1000` |
 | `{{SECURITY_BOT}}` | GitHub login of a bot that opens autofix draft PRs, so the skill doesn't duplicate its work. `unset` if none. | `security-autofix[bot]` |
 | `{{VAULT_ADDR}}` | Secret-store address used by `test-coverage` when a suite needs local secrets. `unset` if you use AWS Secrets Manager / 1Password instead — the skill discovers the store per repo either way. | `https://vault.example.com/` |
-| `{{VAULT_ENV}}` | Vault namespace/env name for local dev. | `platform-us-east-1-dev` |
+| `{{VAULT_ENV}}` | Vault namespace/env name for local dev. | `platform-dev` |
 
 ## Values
 
