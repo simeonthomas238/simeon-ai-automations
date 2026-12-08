@@ -1,6 +1,6 @@
 # Org configuration
 
-Copy this file to `~/.claude/org-config.md` and fill in your company's values. Both skills read it when they
+Copy this file to `~/.claude/org-config.md` and fill in your company's values. The skills read it when they
 hit a `{{TOKEN}}`. Leave a line as `unset` if the concept doesn't exist at your org — the skills will skip the
 step that needs it instead of guessing.
 
@@ -21,6 +21,10 @@ Keep the real values here, on your machine. This file is deliberately not commit
 | `{{SECURITY_BOT}}` | GitHub login of a bot that opens autofix draft PRs, so the skill doesn't duplicate its work. `unset` if none. | `security-autofix[bot]` |
 | `{{VAULT_ADDR}}` | Secret-store address used by `test-coverage` when a suite needs local secrets. `unset` if you use AWS Secrets Manager / 1Password instead — the skill discovers the store per repo either way. | `https://vault.example.com/` |
 | `{{VAULT_ENV}}` | Vault namespace/env name for local dev. | `platform-dev` |
+| `{{VULN_SLACK_CHANNEL}}` | Slack channel ID your services' scheduled security scans post to. `team-vuln-cleanup` searches code for it to build the repo list. | `C0EXAMPLE01` |
+| `{{SECURITY_SCAN_WORKFLOW}}` | Reusable GitHub Actions workflow those scans call. | `example-org/shared-actions/.github/workflows/security-scan.yaml@main` |
+| `{{REPOS_ROOT}}` | Local directory holding one checkout per team repo. | `~/dev/example` |
+| `{{BRANCH_PREFIX}}` | Prefix for fix branches, placed before the ticket key. Leave empty for none. | `yourname/` |
 
 ## Values
 
@@ -38,4 +42,8 @@ VULN_EPIC              =
 SECURITY_BOT           =
 VAULT_ADDR             =
 VAULT_ENV              =
+VULN_SLACK_CHANNEL     =
+SECURITY_SCAN_WORKFLOW =
+REPOS_ROOT             =
+BRANCH_PREFIX          =
 ```

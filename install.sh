@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Install the fix-vuln and test-coverage skills into ~/.claude/skills.
+# Install the fix-vuln, test-coverage and team-vuln-cleanup skills into ~/.claude/skills.
 #
 #   curl -fsSL https://raw.githubusercontent.com/simeonthomas238/simeon-ai-automations/main/install.sh | bash
 #
@@ -10,7 +10,7 @@ REPO="${REPO:-simeonthomas238/simeon-ai-automations}"
 REF="${REF:-main}"
 SKILLS_DIR="${CLAUDE_SKILLS_DIR:-$HOME/.claude/skills}"
 CONFIG="$HOME/.claude/org-config.md"
-SKILLS=(fix-vuln test-coverage)
+SKILLS=(fix-vuln test-coverage team-vuln-cleanup)
 
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
@@ -52,6 +52,7 @@ Installed. Restart Claude Code (or run /doctor) so it picks up the new skills, t
 
   /fix-vuln <dependabot-alert-url>     # or a CVE, or "fix the highs" in a Java repo
   /test-coverage                       # verify a PR, branch, or latest main
+  /team-vuln-cleanup                   # sweep every repo that reports to your vuln channel
 
 EOF
 
