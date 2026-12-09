@@ -22,10 +22,21 @@ They do not overlap, so the three totals add up rather than double-count.
 | `refresh.sh` | fetch + build + replace the frame's content in place |
 | `.slug` | the frame slug, written on first upload; `refresh.sh` updates that frame |
 
+## Setup
+
+Clone to the standard location so the frame's refresh command works as-is:
+
+```bash
+git clone https://github.com/simeonthomas238/simeon-ai-automations.git ~/simeon-ai-automations
+```
+
+Save your frame.clearme.com token to `~/.frame-token` (`chmod 600`). `gh` must be logged in with
+access to security alerts on the repos in `repos.txt`.
+
 ## First upload
 
 ```bash
-FRAME_PAT=$(cat ~/.frame-token) ./refresh.sh
+cd ~/simeon-ai-automations/sp4068-vuln-frame && FRAME_PAT=$(cat ~/.frame-token) ./refresh.sh
 ```
 
 That fetches fresh counts, rebuilds, uploads a new frame, records the slug in
@@ -37,7 +48,7 @@ Same command — once `.slug` exists it replaces that frame's content instead of
 creating a new one, so the URL stays stable:
 
 ```bash
-FRAME_PAT=$(cat ~/.frame-token) ./refresh.sh
+cd ~/simeon-ai-automations/sp4068-vuln-frame && FRAME_PAT=$(cat ~/.frame-token) ./refresh.sh
 ```
 
 Then reload the frame in the browser.

@@ -314,7 +314,8 @@ HTML = r"""<!doctype html>
   <div class="card" id="manual">
     <h2>Live fetch is blocked here</h2>
     <p id="manualmsg">Frames run sandboxed, so this page cannot call the GitHub API.</p>
-    <code class="cmd" id="cmdtext">cd ~/Documents/sp4068-vuln-frame &amp;&amp; FRAME_PAT=$(cat ~/.frame-token) ./refresh.sh</code>
+    <p>First time: <code>git clone https://github.com/simeonthomas238/simeon-ai-automations.git ~/simeon-ai-automations</code>, and save your frame token to <code>~/.frame-token</code>.</p>
+    <code class="cmd" id="cmdtext">cd ~/simeon-ai-automations/sp4068-vuln-frame &amp;&amp; FRAME_PAT=$(cat ~/.frame-token) ./refresh.sh</code>
     <div class="controls">
       <button id="copycmd">Copy command</button>
       <button id="reload">Reload page</button>
