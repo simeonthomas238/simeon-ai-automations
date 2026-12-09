@@ -1,0 +1,532 @@
+{
+  "fetchedAt": "2026-09-14T14:18:38Z",
+  "repos": [
+    {
+      "repo": "secureidentity/airport-verification-service",
+      "jira": "SP-4392,SP-4505",
+      "critical": 12,
+      "high": 18,
+      "medium": 9,
+      "low": 5,
+      "total": 44,
+      "ecosystems": [
+        "maven",
+        "npm"
+      ],
+      "oldest": "2026-06-12T22:13:01Z",
+      "topPackages": [
+        {
+          "name": "orval",
+          "count": 12
+        },
+        {
+          "name": "fast-uri",
+          "count": 8
+        },
+        {
+          "name": "browserslist",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/airport-enrollment-service",
+      "jira": "SP-4470",
+      "critical": 11,
+      "high": 19,
+      "medium": 5,
+      "low": 5,
+      "total": 40,
+      "ecosystems": [
+        "maven",
+        "npm"
+      ],
+      "oldest": "2026-06-12T22:09:11Z",
+      "topPackages": [
+        {
+          "name": "orval",
+          "count": 12
+        },
+        {
+          "name": "fast-uri",
+          "count": 8
+        },
+        {
+          "name": "browserslist",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "repo": "unrestrictedidentity/clearme-api",
+      "jira": "SP-4514",
+      "critical": 11,
+      "high": 7,
+      "medium": 8,
+      "low": 1,
+      "total": 27,
+      "ecosystems": [
+        "npm"
+      ],
+      "oldest": "2024-08-23T23:53:34Z",
+      "topPackages": [
+        {
+          "name": "orval",
+          "count": 12
+        },
+        {
+          "name": "fast-uri",
+          "count": 4
+        },
+        {
+          "name": "@faker-js/faker",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/camp-bff",
+      "jira": "SP-4390",
+      "critical": 0,
+      "high": 60,
+      "medium": 96,
+      "low": 6,
+      "total": 162,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2025-10-02T22:16:14Z",
+      "topPackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "count": 18
+        },
+        {
+          "name": "io.micrometer:micrometer-core",
+          "count": 12
+        },
+        {
+          "name": "io.netty:netty-codec-compression",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/airport-hawaiian-service",
+      "jira": "SP-4255,SP-4503",
+      "critical": 3,
+      "high": 0,
+      "medium": 14,
+      "low": 0,
+      "total": 17,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2025-09-30T16:51:40Z",
+      "topPackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/airport-alaska-service",
+      "jira": "SP-4253",
+      "critical": 3,
+      "high": 0,
+      "medium": 13,
+      "low": 2,
+      "total": 18,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2025-10-29T20:40:26Z",
+      "topPackages": [
+        {
+          "name": "org.apache.tomcat.embed:tomcat-embed-core",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/airport-face-identification-service",
+      "jira": "SP-4469",
+      "critical": 0,
+      "high": 27,
+      "medium": 31,
+      "low": 0,
+      "total": 58,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-06-24T13:51:26Z",
+      "topPackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "count": 9
+        },
+        {
+          "name": "io.micrometer:micrometer-core",
+          "count": 6
+        },
+        {
+          "name": "io.netty:netty-codec-compression",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "repo": "unrestrictedidentity/hours-and-airport-lane-operations-service",
+      "jira": "SP-4601",
+      "critical": 2,
+      "high": 5,
+      "medium": 2,
+      "low": 0,
+      "total": 9,
+      "ecosystems": [
+        "maven",
+        "npm"
+      ],
+      "oldest": "2026-04-10T13:54:46Z",
+      "topPackages": [
+        {
+          "name": "js-yaml",
+          "count": 2
+        },
+        {
+          "name": "next",
+          "count": 2
+        },
+        {
+          "name": "minimatch",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/obelisk-server",
+      "jira": "SP-4388,SP-4509",
+      "critical": 0,
+      "high": 18,
+      "medium": 48,
+      "low": 13,
+      "total": 79,
+      "ecosystems": [
+        "npm"
+      ],
+      "oldest": "2025-04-30T21:10:39Z",
+      "topPackages": [
+        {
+          "name": "fast-uri",
+          "count": 5
+        },
+        {
+          "name": "multer",
+          "count": 3
+        },
+        {
+          "name": "brace-expansion",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/clear-care-bff",
+      "jira": "SP-4389",
+      "critical": 1,
+      "high": 5,
+      "medium": 4,
+      "low": 1,
+      "total": 11,
+      "ecosystems": [
+        "maven",
+        "npm"
+      ],
+      "oldest": "2026-06-12T23:54:18Z",
+      "topPackages": [
+        {
+          "name": "fast-uri",
+          "count": 4
+        },
+        {
+          "name": "io.netty:netty-handler",
+          "count": 1
+        },
+        {
+          "name": "js-yaml",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/tdc-selection-service",
+      "jira": "SP-4511",
+      "critical": 0,
+      "high": 10,
+      "medium": 14,
+      "low": 1,
+      "total": 25,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-06-25T20:09:21Z",
+      "topPackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "count": 3
+        },
+        {
+          "name": "io.micrometer:micrometer-core",
+          "count": 2
+        },
+        {
+          "name": "io.netty:netty-codec",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/ivs-gateway",
+      "jira": "SP-4387,SP-4508",
+      "critical": 0,
+      "high": 10,
+      "medium": 7,
+      "low": 0,
+      "total": 17,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-08-03T18:06:57Z",
+      "topPackages": [
+        {
+          "name": "io.micrometer:micrometer-core",
+          "count": 4
+        },
+        {
+          "name": "org.apache.httpcomponents.core5:httpcore5",
+          "count": 3
+        },
+        {
+          "name": "org.apache.httpcomponents.core5:httpcore5-h2",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "repo": "unrestrictedidentity/mobile-proxy",
+      "jira": "SP-4637",
+      "critical": 1,
+      "high": 0,
+      "medium": 4,
+      "low": 0,
+      "total": 5,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-07-27T20:58:31Z",
+      "topPackages": [
+        {
+          "name": "io.netty:netty-handler",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "repo": "unrestrictedidentity/myclearme",
+      "jira": "SP-4393",
+      "critical": 0,
+      "high": 10,
+      "medium": 2,
+      "low": 4,
+      "total": 16,
+      "ecosystems": [
+        "maven",
+        "npm"
+      ],
+      "oldest": "2025-10-07T19:04:25Z",
+      "topPackages": [
+        {
+          "name": "minimatch",
+          "count": 8
+        },
+        {
+          "name": "glob",
+          "count": 1
+        },
+        {
+          "name": "picomatch",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/airport-gallery-job",
+      "jira": "SP-4502",
+      "critical": 0,
+      "high": 4,
+      "medium": 3,
+      "low": 1,
+      "total": 8,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2025-03-18T16:37:49Z",
+      "topPackages": [
+        {
+          "name": "io.micrometer:micrometer-core",
+          "count": 2
+        },
+        {
+          "name": "org.apache.httpcomponents.core5:httpcore5",
+          "count": 1
+        },
+        {
+          "name": "org.apache.httpcomponents.core5:httpcore5-h2",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/airport-member-photo-service",
+      "jira": "SP-4477,SP-4504",
+      "critical": 0,
+      "high": 4,
+      "medium": 3,
+      "low": 0,
+      "total": 7,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-07-28T17:26:31Z",
+      "topPackages": [
+        {
+          "name": "io.micrometer:micrometer-core",
+          "count": 2
+        },
+        {
+          "name": "org.apache.httpcomponents.core5:httpcore5",
+          "count": 1
+        },
+        {
+          "name": "org.apache.httpcomponents.core5:httpcore5-h2",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/delta-service",
+      "jira": "SP-4254",
+      "critical": 0,
+      "high": 1,
+      "medium": 19,
+      "low": 0,
+      "total": 20,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2025-10-06T22:45:13Z",
+      "topPackages": [
+        {
+          "name": "org.apache.thrift:libthrift",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "repo": "unrestrictedidentity/subscription-payment-service",
+      "jira": "SP-4134,SP-4510",
+      "critical": 0,
+      "high": 2,
+      "medium": 0,
+      "low": 3,
+      "total": 5,
+      "ecosystems": [
+        "npm"
+      ],
+      "oldest": "2026-06-12T22:14:31Z",
+      "topPackages": [
+        {
+          "name": "js-yaml",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/united-service",
+      "jira": "SP-4252",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "total": 2,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2025-10-29T20:38:25Z",
+      "topPackages": []
+    },
+    {
+      "repo": "unrestrictedidentity/billing-gateway-service",
+      "jira": "SP-4251,SP-4391,SP-4506",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "total": 2,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-07-06T00:11:16Z",
+      "topPackages": []
+    },
+    {
+      "repo": "secureidentity/clear-care-ui",
+      "jira": "SP-4599",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": []
+    },
+    {
+      "repo": "secureidentity/db-purger",
+      "jira": "SP-4507",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": []
+    },
+    {
+      "repo": "secureidentity/zendesk-gateway",
+      "jira": "SP-4600",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": []
+    },
+    {
+      "repo": "unrestrictedidentity/concierge-service",
+      "jira": "SP-4512",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": []
+    }
+  ]
+}

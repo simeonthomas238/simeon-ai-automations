@@ -1,0 +1,21 @@
+# Repos in the WBR view. Must match owner/repo in repos.txt.
+# concon-auth-service is on the WBR list but archived, so repos.txt does not track it.
+# myclearme-bff on the WBR list is unrestrictedidentity/myclearme.
+secureidentity/airport-boarding-pass-service
+secureidentity/airport-enrollment-service
+secureidentity/airport-enrollment-status-service
+secureidentity/airport-face-identification-service
+secureidentity/airport-member-photo-service
+secureidentity/airport-verification-service
+unrestrictedidentity/billing-gateway-service
+secureidentity/camp-bff
+secureidentity/clear-care-bff
+secureidentity/clear-care-ui
+secureidentity/consent-service
+secureidentity/ivs-gateway
+unrestrictedidentity/merlin-bff
+unrestrictedidentity/mobile-proxy
+unrestrictedidentity/myclearme
+secureidentity/obelisk-server
+unrestrictedidentity/subscription-payment-service
+secureidentity/tdc-selection-service

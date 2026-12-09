@@ -1,0 +1,4842 @@
+{
+  "fetchedAt": "2026-12-09T15:55:23Z",
+  "sla": {
+    "critical": 14,
+    "high": 30,
+    "medium": 90,
+    "low": 120,
+    "confirmed": {
+      "critical": true,
+      "high": true,
+      "medium": true,
+      "low": true
+    }
+  },
+  "slaSummary": {
+    "bySeverity": [
+      {
+        "key": "critical",
+        "limit": 14,
+        "confirmed": true,
+        "total": 10,
+        "within": 10,
+        "breached": 0,
+        "worstDays": 7,
+        "repos": 0
+      },
+      {
+        "key": "high",
+        "limit": 30,
+        "confirmed": true,
+        "total": 148,
+        "within": 134,
+        "breached": 14,
+        "worstDays": 1164,
+        "repos": 7
+      },
+      {
+        "key": "medium",
+        "limit": 90,
+        "confirmed": true,
+        "total": 126,
+        "within": 116,
+        "breached": 10,
+        "worstDays": 546,
+        "repos": 3
+      },
+      {
+        "key": "low",
+        "limit": 120,
+        "confirmed": true,
+        "total": 24,
+        "within": 19,
+        "breached": 5,
+        "worstDays": 179,
+        "repos": 5
+      }
+    ],
+    "scored": {
+      "total": 158,
+      "within": 144,
+      "breached": 14
+    },
+    "breachedRepos": [
+      {
+        "repo": "secureidentity/obelisk-server",
+        "jira": "SP-4388,SP-4509",
+        "breached": 2,
+        "worstDays": 1164,
+        "worst": {
+          "src": "secret",
+          "sev": "high",
+          "days": 1164,
+          "type": "Amazon AWS Secret Access Key",
+          "url": "https://github.com/secureidentity/obelisk-server/security/secret-scanning/2"
+        }
+      },
+      {
+        "repo": "unrestrictedidentity/myclearme",
+        "jira": "SP-4393",
+        "breached": 2,
+        "worstDays": 546,
+        "worst": {
+          "src": "code",
+          "sev": "high",
+          "days": 546,
+          "rule": "actions/untrusted-checkout/high",
+          "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/8"
+        }
+      },
+      {
+        "repo": "unrestrictedidentity/billing-gateway-service",
+        "jira": "SP-4251,SP-4391,SP-4506",
+        "breached": 2,
+        "worstDays": 447,
+        "worst": {
+          "src": "secret",
+          "sev": "high",
+          "days": 447,
+          "type": "Stripe Webhook Signing Secret",
+          "url": "https://github.com/unrestrictedidentity/billing-gateway-service/security/secret-scanning/4"
+        }
+      },
+      {
+        "repo": "secureidentity/delta-service",
+        "jira": "SP-4254",
+        "breached": 2,
+        "worstDays": 439,
+        "worst": {
+          "src": "secret",
+          "sev": "high",
+          "days": 439,
+          "type": "Amazon AWS Access Key ID",
+          "url": "https://github.com/secureidentity/delta-service/security/secret-scanning/2"
+        }
+      },
+      {
+        "repo": "secureidentity/airport-hawaiian-service",
+        "jira": "SP-4255,SP-4503",
+        "breached": 3,
+        "worstDays": 434,
+        "worst": {
+          "src": "code",
+          "sev": "high",
+          "days": 434,
+          "rule": "java/implicit-cast-in-compound-assignment",
+          "url": "https://github.com/secureidentity/airport-hawaiian-service/security/code-scanning/1"
+        }
+      },
+      {
+        "repo": "secureidentity/united-service",
+        "jira": "SP-4252",
+        "breached": 2,
+        "worstDays": 420,
+        "worst": {
+          "src": "secret",
+          "sev": "high",
+          "days": 420,
+          "type": "Amazon AWS Access Key ID",
+          "url": "https://github.com/secureidentity/united-service/security/secret-scanning/2"
+        }
+      },
+      {
+        "repo": "unrestrictedidentity/clearme-api",
+        "jira": "SP-4514",
+        "breached": 1,
+        "worstDays": 35,
+        "worst": {
+          "src": "dependabot",
+          "sev": "high",
+          "days": 35,
+          "pkg": "decode-uri-component",
+          "ghsa": "GHSA-qr28-fpjm-wq7f",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/359"
+        }
+      }
+    ]
+  },
+  "repos": [
+    {
+      "repo": "secureidentity/airport-enrollment-service",
+      "jira": "SP-4470",
+      "critical": 4,
+      "high": 54,
+      "medium": 31,
+      "low": 7,
+      "total": 96,
+      "ecosystems": [
+        "maven",
+        "npm"
+      ],
+      "oldest": "2026-06-12T22:09:11Z",
+      "topPackages": [
+        {
+          "name": "tar",
+          "count": 44
+        },
+        {
+          "name": "cross-spawn",
+          "count": 12
+        },
+        {
+          "name": "ws",
+          "count": 2
+        }
+      ],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [
+        {
+          "key": "critical",
+          "limit": 14,
+          "total": 4,
+          "within": 4,
+          "breached": 0,
+          "worstDays": 7
+        },
+        {
+          "key": "high",
+          "limit": 30,
+          "total": 54,
+          "within": 54,
+          "breached": 0,
+          "worstDays": 7
+        },
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 31,
+          "within": 31,
+          "breached": 0,
+          "worstDays": 71
+        },
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 7,
+          "within": 6,
+          "breached": 1,
+          "worstDays": 179
+        }
+      ],
+      "breaches": [
+        {
+          "src": "dependabot",
+          "sev": "low",
+          "days": 179,
+          "pkg": "esbuild",
+          "ghsa": "GHSA-g7r4-m6w7-qqqr",
+          "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/399"
+        }
+      ],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/airport-verification-service",
+      "jira": "SP-4392,SP-4505",
+      "critical": 2,
+      "high": 50,
+      "medium": 33,
+      "low": 7,
+      "total": 92,
+      "ecosystems": [
+        "maven",
+        "npm"
+      ],
+      "oldest": "2026-06-12T22:13:01Z",
+      "topPackages": [
+        {
+          "name": "tar",
+          "count": 44
+        },
+        {
+          "name": "cross-spawn",
+          "count": 6
+        },
+        {
+          "name": "ws",
+          "count": 2
+        }
+      ],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [
+        {
+          "key": "critical",
+          "limit": 14,
+          "total": 2,
+          "within": 2,
+          "breached": 0,
+          "worstDays": 7
+        },
+        {
+          "key": "high",
+          "limit": 30,
+          "total": 50,
+          "within": 50,
+          "breached": 0,
+          "worstDays": 7
+        },
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 33,
+          "within": 33,
+          "breached": 0,
+          "worstDays": 71
+        },
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 7,
+          "within": 6,
+          "breached": 1,
+          "worstDays": 179
+        }
+      ],
+      "breaches": [
+        {
+          "src": "dependabot",
+          "sev": "low",
+          "days": 179,
+          "pkg": "esbuild",
+          "ghsa": "GHSA-g7r4-m6w7-qqqr",
+          "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/441"
+        }
+      ],
+      "breachesScored": []
+    },
+    {
+      "repo": "unrestrictedidentity/subscription-payment-service",
+      "jira": "SP-4134,SP-4510",
+      "critical": 1,
+      "high": 20,
+      "medium": 16,
+      "low": 4,
+      "total": 41,
+      "ecosystems": [
+        "maven",
+        "npm"
+      ],
+      "oldest": "2026-06-12T22:14:31Z",
+      "topPackages": [
+        {
+          "name": "tar",
+          "count": 18
+        },
+        {
+          "name": "cross-spawn",
+          "count": 3
+        }
+      ],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [
+        {
+          "key": "critical",
+          "limit": 14,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 7
+        },
+        {
+          "key": "high",
+          "limit": 30,
+          "total": 20,
+          "within": 20,
+          "breached": 0,
+          "worstDays": 7
+        },
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 16,
+          "within": 16,
+          "breached": 0,
+          "worstDays": 71
+        },
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 4,
+          "within": 3,
+          "breached": 1,
+          "worstDays": 179
+        }
+      ],
+      "breaches": [
+        {
+          "src": "dependabot",
+          "sev": "low",
+          "days": 179,
+          "pkg": "esbuild",
+          "ghsa": "GHSA-g7r4-m6w7-qqqr",
+          "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/197"
+        }
+      ],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/obelisk-server",
+      "jira": "SP-4388,SP-4509",
+      "critical": 1,
+      "high": 4,
+      "medium": 7,
+      "low": 1,
+      "total": 13,
+      "ecosystems": [
+        "npm"
+      ],
+      "oldest": "2026-10-11T17:04:34Z",
+      "topPackages": [
+        {
+          "name": "cross-spawn",
+          "count": 3
+        },
+        {
+          "name": "dompurify",
+          "count": 1
+        },
+        {
+          "name": "ws",
+          "count": 1
+        }
+      ],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 2,
+        "active": 0,
+        "inactive": 1,
+        "unknown": 1,
+        "bypassed": 0,
+        "oldest": "2023-10-02T14:57:18Z",
+        "types": [
+          {
+            "name": "Amazon AWS Access Key ID",
+            "count": 1,
+            "active": 0,
+            "inactive": 1,
+            "unknown": 0
+          },
+          {
+            "name": "Amazon AWS Secret Access Key",
+            "count": 1,
+            "active": 0,
+            "inactive": 0,
+            "unknown": 1
+          }
+        ]
+      },
+      "sla": [
+        {
+          "key": "critical",
+          "limit": 14,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 0
+        },
+        {
+          "key": "high",
+          "limit": 30,
+          "total": 6,
+          "within": 4,
+          "breached": 2,
+          "worstDays": 1164
+        },
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 7,
+          "within": 7,
+          "breached": 0,
+          "worstDays": 26
+        },
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 58
+        }
+      ],
+      "breaches": [
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 1164,
+          "type": "Amazon AWS Secret Access Key",
+          "url": "https://github.com/secureidentity/obelisk-server/security/secret-scanning/2"
+        },
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 1164,
+          "type": "Amazon AWS Access Key ID",
+          "url": "https://github.com/secureidentity/obelisk-server/security/secret-scanning/1"
+        }
+      ],
+      "breachesScored": [
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 1164,
+          "type": "Amazon AWS Secret Access Key",
+          "url": "https://github.com/secureidentity/obelisk-server/security/secret-scanning/2"
+        },
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 1164,
+          "type": "Amazon AWS Access Key ID",
+          "url": "https://github.com/secureidentity/obelisk-server/security/secret-scanning/1"
+        }
+      ]
+    },
+    {
+      "repo": "unrestrictedidentity/clearme-api",
+      "jira": "SP-4514",
+      "critical": 1,
+      "high": 3,
+      "medium": 7,
+      "low": 4,
+      "total": 15,
+      "ecosystems": [
+        "npm"
+      ],
+      "oldest": "2026-06-24T01:01:35Z",
+      "topPackages": [
+        {
+          "name": "cross-spawn",
+          "count": 3
+        },
+        {
+          "name": "decode-uri-component",
+          "count": 1
+        }
+      ],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [
+        {
+          "key": "critical",
+          "limit": 14,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 7
+        },
+        {
+          "key": "high",
+          "limit": 30,
+          "total": 3,
+          "within": 2,
+          "breached": 1,
+          "worstDays": 35
+        },
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 7,
+          "within": 6,
+          "breached": 1,
+          "worstDays": 99
+        },
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 4,
+          "within": 3,
+          "breached": 1,
+          "worstDays": 168
+        }
+      ],
+      "breaches": [
+        {
+          "src": "dependabot",
+          "sev": "low",
+          "days": 168,
+          "pkg": "esbuild",
+          "ghsa": "GHSA-g7r4-m6w7-qqqr",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/248"
+        },
+        {
+          "src": "dependabot",
+          "sev": "medium",
+          "days": 99,
+          "pkg": "decode-uri-component",
+          "ghsa": "GHSA-vcc3-ghjq-m6fr",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/286"
+        },
+        {
+          "src": "dependabot",
+          "sev": "high",
+          "days": 35,
+          "pkg": "decode-uri-component",
+          "ghsa": "GHSA-qr28-fpjm-wq7f",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/359"
+        }
+      ],
+      "breachesScored": [
+        {
+          "src": "dependabot",
+          "sev": "high",
+          "days": 35,
+          "pkg": "decode-uri-component",
+          "ghsa": "GHSA-qr28-fpjm-wq7f",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/359"
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/clear-care-bff",
+      "jira": "SP-4389",
+      "critical": 1,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 1,
+      "ecosystems": [
+        "npm"
+      ],
+      "oldest": "2026-12-02T19:09:26Z",
+      "topPackages": [
+        {
+          "name": "cross-spawn",
+          "count": 1
+        }
+      ],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [
+        {
+          "key": "critical",
+          "limit": 14,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 6
+        }
+      ],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/airport-alaska-service",
+      "jira": "SP-4253",
+      "critical": 0,
+      "high": 3,
+      "medium": 5,
+      "low": 0,
+      "total": 8,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-09-30T15:40:49Z",
+      "topPackages": [
+        {
+          "name": "org.xerial.snappy:snappy-java",
+          "count": 2
+        },
+        {
+          "name": "com.google.guava:guava",
+          "count": 1
+        }
+      ],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [
+        {
+          "key": "high",
+          "limit": 30,
+          "total": 3,
+          "within": 3,
+          "breached": 0,
+          "worstDays": 4
+        },
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 5,
+          "within": 5,
+          "breached": 0,
+          "worstDays": 70
+        }
+      ],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "unrestrictedidentity/myclearme",
+      "jira": "SP-4393",
+      "critical": 0,
+      "high": 1,
+      "medium": 6,
+      "low": 1,
+      "total": 8,
+      "ecosystems": [
+        "npm"
+      ],
+      "oldest": "2026-06-12T22:14:16Z",
+      "topPackages": [
+        {
+          "name": "zod",
+          "count": 1
+        }
+      ],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 1,
+        "medium": 8,
+        "low": 0,
+        "quality": 0,
+        "total": 9,
+        "tools": [
+          "CodeQL"
+        ],
+        "oldest": "2025-06-11T15:14:32Z",
+        "topRules": [
+          {
+            "id": "actions/missing-workflow-permissions",
+            "sev": "medium",
+            "count": 8
+          },
+          {
+            "id": "actions/untrusted-checkout/high",
+            "sev": "high",
+            "count": 1
+          }
+        ]
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [
+        {
+          "key": "high",
+          "limit": 30,
+          "total": 2,
+          "within": 0,
+          "breached": 2,
+          "worstDays": 546
+        },
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 14,
+          "within": 6,
+          "breached": 8,
+          "worstDays": 546
+        },
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 1,
+          "within": 0,
+          "breached": 1,
+          "worstDays": 179
+        }
+      ],
+      "breaches": [
+        {
+          "src": "code",
+          "sev": "high",
+          "days": 546,
+          "rule": "actions/untrusted-checkout/high",
+          "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/8"
+        },
+        {
+          "src": "code",
+          "sev": "medium",
+          "days": 546,
+          "rule": "actions/missing-workflow-permissions",
+          "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/7"
+        },
+        {
+          "src": "code",
+          "sev": "medium",
+          "days": 546,
+          "rule": "actions/missing-workflow-permissions",
+          "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/5"
+        },
+        {
+          "src": "code",
+          "sev": "medium",
+          "days": 546,
+          "rule": "actions/missing-workflow-permissions",
+          "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/4"
+        },
+        {
+          "src": "code",
+          "sev": "medium",
+          "days": 546,
+          "rule": "actions/missing-workflow-permissions",
+          "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/3"
+        }
+      ],
+      "breachesScored": [
+        {
+          "src": "code",
+          "sev": "high",
+          "days": 546,
+          "rule": "actions/untrusted-checkout/high",
+          "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/8"
+        },
+        {
+          "src": "dependabot",
+          "sev": "high",
+          "days": 43,
+          "pkg": "zod",
+          "ghsa": "GHSA-mrhx-c7xc-m3w5",
+          "url": "https://github.com/unrestrictedidentity/myclearme/security/dependabot/862"
+        }
+      ]
+    },
+    {
+      "repo": "unrestrictedidentity/hours-and-airport-lane-operations-service",
+      "jira": "SP-4601",
+      "critical": 0,
+      "high": 1,
+      "medium": 0,
+      "low": 0,
+      "total": 1,
+      "ecosystems": [
+        "npm"
+      ],
+      "oldest": "2026-12-01T18:14:16Z",
+      "topPackages": [
+        {
+          "name": "minimatch",
+          "count": 1
+        }
+      ],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [
+        {
+          "key": "high",
+          "limit": 30,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 7
+        }
+      ],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/airport-face-identification-service",
+      "jira": "SP-4469",
+      "critical": 0,
+      "high": 0,
+      "medium": 3,
+      "low": 0,
+      "total": 3,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-10-29T02:06:52Z",
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 3,
+          "within": 3,
+          "breached": 0,
+          "worstDays": 41
+        }
+      ],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/united-service",
+      "jira": "SP-4252",
+      "critical": 0,
+      "high": 0,
+      "medium": 2,
+      "low": 0,
+      "total": 2,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-10-29T17:04:22Z",
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 2,
+        "active": 0,
+        "inactive": 1,
+        "unknown": 1,
+        "bypassed": 0,
+        "oldest": "2025-10-15T15:04:25Z",
+        "types": [
+          {
+            "name": "Amazon AWS Access Key ID",
+            "count": 1,
+            "active": 0,
+            "inactive": 1,
+            "unknown": 0
+          },
+          {
+            "name": "Amazon AWS Secret Access Key",
+            "count": 1,
+            "active": 0,
+            "inactive": 0,
+            "unknown": 1
+          }
+        ]
+      },
+      "sla": [
+        {
+          "key": "high",
+          "limit": 30,
+          "total": 2,
+          "within": 0,
+          "breached": 2,
+          "worstDays": 420
+        },
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 2,
+          "within": 2,
+          "breached": 0,
+          "worstDays": 40
+        }
+      ],
+      "breaches": [
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 420,
+          "type": "Amazon AWS Access Key ID",
+          "url": "https://github.com/secureidentity/united-service/security/secret-scanning/2"
+        },
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 420,
+          "type": "Amazon AWS Secret Access Key",
+          "url": "https://github.com/secureidentity/united-service/security/secret-scanning/1"
+        }
+      ],
+      "breachesScored": [
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 420,
+          "type": "Amazon AWS Access Key ID",
+          "url": "https://github.com/secureidentity/united-service/security/secret-scanning/2"
+        },
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 420,
+          "type": "Amazon AWS Secret Access Key",
+          "url": "https://github.com/secureidentity/united-service/security/secret-scanning/1"
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/airport-boarding-pass-service",
+      "jira": "",
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 0,
+      "total": 1,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-10-29T02:14:48Z",
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 41
+        }
+      ],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/airport-gallery-job",
+      "jira": "SP-4502",
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 0,
+      "total": 1,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-11-02T18:24:52Z",
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 36
+        }
+      ],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/db-purger",
+      "jira": "SP-4507",
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 0,
+      "total": 1,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-11-02T18:24:57Z",
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 36
+        }
+      ],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/delta-service",
+      "jira": "SP-4254",
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 0,
+      "total": 1,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-11-02T23:24:11Z",
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "quality": 0,
+        "total": 1,
+        "tools": [
+          "CodeQL"
+        ],
+        "oldest": "2025-10-06T22:47:22Z",
+        "topRules": [
+          {
+            "id": "java/unsafe-hostname-verification",
+            "sev": "medium",
+            "count": 1
+          }
+        ]
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 2,
+        "active": 0,
+        "inactive": 1,
+        "unknown": 1,
+        "bypassed": 0,
+        "oldest": "2025-09-26T15:55:03Z",
+        "types": [
+          {
+            "name": "Amazon AWS Access Key ID",
+            "count": 1,
+            "active": 0,
+            "inactive": 1,
+            "unknown": 0
+          },
+          {
+            "name": "Amazon AWS Secret Access Key",
+            "count": 1,
+            "active": 0,
+            "inactive": 0,
+            "unknown": 1
+          }
+        ]
+      },
+      "sla": [
+        {
+          "key": "high",
+          "limit": 30,
+          "total": 2,
+          "within": 0,
+          "breached": 2,
+          "worstDays": 439
+        },
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 2,
+          "within": 1,
+          "breached": 1,
+          "worstDays": 428
+        }
+      ],
+      "breaches": [
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 439,
+          "type": "Amazon AWS Access Key ID",
+          "url": "https://github.com/secureidentity/delta-service/security/secret-scanning/2"
+        },
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 439,
+          "type": "Amazon AWS Secret Access Key",
+          "url": "https://github.com/secureidentity/delta-service/security/secret-scanning/1"
+        },
+        {
+          "src": "code",
+          "sev": "medium",
+          "days": 428,
+          "rule": "java/unsafe-hostname-verification",
+          "url": "https://github.com/secureidentity/delta-service/security/code-scanning/1"
+        }
+      ],
+      "breachesScored": [
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 439,
+          "type": "Amazon AWS Access Key ID",
+          "url": "https://github.com/secureidentity/delta-service/security/secret-scanning/2"
+        },
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 439,
+          "type": "Amazon AWS Secret Access Key",
+          "url": "https://github.com/secureidentity/delta-service/security/secret-scanning/1"
+        }
+      ]
+    },
+    {
+      "repo": "unrestrictedidentity/billing-gateway-service",
+      "jira": "SP-4251,SP-4391,SP-4506",
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 0,
+      "total": 1,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-10-30T18:16:44Z",
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 2,
+        "active": 0,
+        "inactive": 1,
+        "unknown": 1,
+        "bypassed": 0,
+        "oldest": "2025-09-17T16:28:49Z",
+        "types": [
+          {
+            "name": "Stripe Test API Secret Key",
+            "count": 1,
+            "active": 0,
+            "inactive": 1,
+            "unknown": 0
+          },
+          {
+            "name": "Stripe Webhook Signing Secret",
+            "count": 1,
+            "active": 0,
+            "inactive": 0,
+            "unknown": 1
+          }
+        ]
+      },
+      "sla": [
+        {
+          "key": "high",
+          "limit": 30,
+          "total": 2,
+          "within": 0,
+          "breached": 2,
+          "worstDays": 447
+        },
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 39
+        }
+      ],
+      "breaches": [
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 447,
+          "type": "Stripe Webhook Signing Secret",
+          "url": "https://github.com/unrestrictedidentity/billing-gateway-service/security/secret-scanning/4"
+        },
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 447,
+          "type": "Stripe Test API Secret Key",
+          "url": "https://github.com/unrestrictedidentity/billing-gateway-service/security/secret-scanning/1"
+        }
+      ],
+      "breachesScored": [
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 447,
+          "type": "Stripe Webhook Signing Secret",
+          "url": "https://github.com/unrestrictedidentity/billing-gateway-service/security/secret-scanning/4"
+        },
+        {
+          "src": "secret",
+          "sev": "high",
+          "days": 447,
+          "type": "Stripe Test API Secret Key",
+          "url": "https://github.com/unrestrictedidentity/billing-gateway-service/security/secret-scanning/1"
+        }
+      ]
+    },
+    {
+      "repo": "unrestrictedidentity/concierge-service",
+      "jira": "SP-4512",
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 0,
+      "total": 1,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-10-28T22:21:20Z",
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 41
+        }
+      ],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "unrestrictedidentity/mobile-proxy",
+      "jira": "SP-4637",
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 0,
+      "total": 1,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-10-30T19:28:42Z",
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 39
+        }
+      ],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/airport-enrollment-status-service",
+      "jira": "",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/airport-hawaiian-service",
+      "jira": "SP-4255,SP-4503",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 3,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 3,
+        "tools": [
+          "CodeQL"
+        ],
+        "oldest": "2025-09-30T16:52:50Z",
+        "topRules": [
+          {
+            "id": "java/insecure-trustmanager",
+            "sev": "high",
+            "count": 2
+          },
+          {
+            "id": "java/implicit-cast-in-compound-assignment",
+            "sev": "high",
+            "count": 1
+          }
+        ]
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [
+        {
+          "key": "high",
+          "limit": 30,
+          "total": 3,
+          "within": 0,
+          "breached": 3,
+          "worstDays": 434
+        }
+      ],
+      "breaches": [
+        {
+          "src": "code",
+          "sev": "high",
+          "days": 434,
+          "rule": "java/implicit-cast-in-compound-assignment",
+          "url": "https://github.com/secureidentity/airport-hawaiian-service/security/code-scanning/1"
+        },
+        {
+          "src": "code",
+          "sev": "high",
+          "days": 372,
+          "rule": "java/insecure-trustmanager",
+          "url": "https://github.com/secureidentity/airport-hawaiian-service/security/code-scanning/3"
+        },
+        {
+          "src": "code",
+          "sev": "high",
+          "days": 372,
+          "rule": "java/insecure-trustmanager",
+          "url": "https://github.com/secureidentity/airport-hawaiian-service/security/code-scanning/2"
+        }
+      ],
+      "breachesScored": [
+        {
+          "src": "code",
+          "sev": "high",
+          "days": 434,
+          "rule": "java/implicit-cast-in-compound-assignment",
+          "url": "https://github.com/secureidentity/airport-hawaiian-service/security/code-scanning/1"
+        },
+        {
+          "src": "code",
+          "sev": "high",
+          "days": 372,
+          "rule": "java/insecure-trustmanager",
+          "url": "https://github.com/secureidentity/airport-hawaiian-service/security/code-scanning/3"
+        },
+        {
+          "src": "code",
+          "sev": "high",
+          "days": 372,
+          "rule": "java/insecure-trustmanager",
+          "url": "https://github.com/secureidentity/airport-hawaiian-service/security/code-scanning/2"
+        }
+      ]
+    },
+    {
+      "repo": "secureidentity/airport-member-photo-service",
+      "jira": "SP-4477,SP-4504",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/camp-bff",
+      "jira": "SP-4390",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/clear-care-ui",
+      "jira": "SP-4599",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": [],
+      "code": {
+        "state": "never-run",
+        "note": "no analysis found",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/consent-service",
+      "jira": "",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/ivs-gateway",
+      "jira": "SP-4387,SP-4508",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/tdc-selection-service",
+      "jira": "SP-4511",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "secureidentity/zendesk-gateway",
+      "jira": "SP-4600",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [],
+      "breaches": [],
+      "breachesScored": []
+    },
+    {
+      "repo": "unrestrictedidentity/merlin-bff",
+      "jira": "",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      },
+      "sla": [],
+      "breaches": [],
+      "breachesScored": []
+    }
+  ],
+  "alerts": [
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 4,
+      "pkg": "com.google.guava:guava",
+      "ghsa": "GHSA-xxph-c9ww-hj94",
+      "url": "https://github.com/secureidentity/airport-alaska-service/security/dependabot/211",
+      "repo": "secureidentity/airport-alaska-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 4,
+      "pkg": "io.opentelemetry:opentelemetry-api",
+      "ghsa": "GHSA-ccrj-gw8r-854m",
+      "url": "https://github.com/secureidentity/airport-alaska-service/security/dependabot/210",
+      "repo": "secureidentity/airport-alaska-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 4,
+      "pkg": "org.xerial.snappy:snappy-java",
+      "ghsa": "GHSA-gwq9-9ffj-mvrv",
+      "url": "https://github.com/secureidentity/airport-alaska-service/security/dependabot/209",
+      "repo": "secureidentity/airport-alaska-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 4,
+      "pkg": "org.xerial.snappy:snappy-java",
+      "ghsa": "GHSA-xqrx-qh46-34m7",
+      "url": "https://github.com/secureidentity/airport-alaska-service/security/dependabot/208",
+      "repo": "secureidentity/airport-alaska-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 4,
+      "pkg": "org.xerial.snappy:snappy-java",
+      "ghsa": "GHSA-q233-g92q-qxp6",
+      "url": "https://github.com/secureidentity/airport-alaska-service/security/dependabot/207",
+      "repo": "secureidentity/airport-alaska-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 70,
+      "pkg": "org.hibernate:hibernate-validator",
+      "ghsa": "GHSA-7v6m-28jr-rg84",
+      "url": "https://github.com/secureidentity/airport-alaska-service/security/dependabot/197",
+      "repo": "secureidentity/airport-alaska-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 70,
+      "pkg": "org.hibernate:hibernate-validator",
+      "ghsa": "GHSA-rmrm-75hp-phr2",
+      "url": "https://github.com/secureidentity/airport-alaska-service/security/dependabot/196",
+      "repo": "secureidentity/airport-alaska-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 70,
+      "pkg": "org.hibernate:hibernate-validator",
+      "ghsa": "GHSA-x83m-pf6f-pf9g",
+      "url": "https://github.com/secureidentity/airport-alaska-service/security/dependabot/195",
+      "repo": "secureidentity/airport-alaska-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 41,
+      "pkg": "io.opentelemetry:opentelemetry-api",
+      "ghsa": "GHSA-ccrj-gw8r-854m",
+      "url": "https://github.com/secureidentity/airport-boarding-pass-service/security/dependabot/124",
+      "repo": "secureidentity/airport-boarding-pass-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 1,
+      "pkg": "tar",
+      "ghsa": "GHSA-5qxq-cgm8-6j7r",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/731",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 1,
+      "pkg": "tar",
+      "ghsa": "GHSA-343g-5v7x-x325",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/730",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 1,
+      "pkg": "tar",
+      "ghsa": "GHSA-9239-v992-p74f",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/729",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 1,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-w3gc-668g-rf8f",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/728",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 1,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-w3gc-668g-rf8f",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/727",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 1,
+      "pkg": "tar",
+      "ghsa": "GHSA-5qxq-cgm8-6j7r",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/726",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 1,
+      "pkg": "tar",
+      "ghsa": "GHSA-343g-5v7x-x325",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/725",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 1,
+      "pkg": "tar",
+      "ghsa": "GHSA-9239-v992-p74f",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/724",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 1,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-w3gc-668g-rf8f",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/723",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 1,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-w3gc-668g-rf8f",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/722",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 1,
+      "pkg": "glob",
+      "ghsa": "GHSA-c6wh-w8c3-cv3g",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/721",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 1,
+      "pkg": "glob",
+      "ghsa": "GHSA-c6wh-w8c3-cv3g",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/720",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 5,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-m6qr-m48x-3xhh",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/719",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 5,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-m6qr-m48x-3xhh",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/718",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 5,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-m6qr-m48x-3xhh",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/717",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 5,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-m6qr-m48x-3xhh",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/716",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 6,
+      "pkg": "tar",
+      "ghsa": "GHSA-xm6h-2993-3ch9",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/715",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 6,
+      "pkg": "tar",
+      "ghsa": "GHSA-9hmx-4f52-v64x",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/714",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 6,
+      "pkg": "tar",
+      "ghsa": "GHSA-xm6h-2993-3ch9",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/713",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 6,
+      "pkg": "tar",
+      "ghsa": "GHSA-9hmx-4f52-v64x",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/712",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-wpwg-r92p-fjjh",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/711",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-rgjp-p5j7-w36x",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/710",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-qv2w-fc3h-pm27",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/709",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-p96f-8xj2-g85p",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/708",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-mpg7-vg3p-wc3m",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/707",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-ffhw-4r4q-5cwv",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/706",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-7c32-79xj-j3jp",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/705",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-72fp-85cc-g945",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/704",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-ph3c-p786-j4rp",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/703",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-mhqm-9wj8-w7r4",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/702",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-jmj2-9c5q-vw73",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/701",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-hqgx-p3r3-2cfg",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/700",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-gvrf-jx37-rjv5",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/699",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-6wwr-g865-f46r",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/698",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-4pf9-5fpx-xmr6",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/697",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-3wwj-8j6r-q339",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/696",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-98v3-7xjr-fg83",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/695",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-wpwg-r92p-fjjh",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/694",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-rgjp-p5j7-w36x",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/693",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-qv2w-fc3h-pm27",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/692",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-p96f-8xj2-g85p",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/691",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-mpg7-vg3p-wc3m",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/690",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-ffhw-4r4q-5cwv",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/689",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-7c32-79xj-j3jp",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/688",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-72fp-85cc-g945",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/687",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-ph3c-p786-j4rp",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/686",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-mhqm-9wj8-w7r4",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/685",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-jmj2-9c5q-vw73",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/684",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-hqgx-p3r3-2cfg",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/683",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-gvrf-jx37-rjv5",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/682",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-6wwr-g865-f46r",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/681",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-4pf9-5fpx-xmr6",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/680",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-3wwj-8j6r-q339",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/679",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-98v3-7xjr-fg83",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/678",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "ws",
+      "ghsa": "GHSA-37g9-w4hg-h9qr",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/677",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 7,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-c859-jr93-m5j4",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/676",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "critical",
+      "days": 7,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-ghv9-86vm-4v8m",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/675",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "critical",
+      "days": 7,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-ghv9-86vm-4v8m",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/674",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 7,
+      "pkg": "glob",
+      "ghsa": "GHSA-3g3m-2fjr-6pw4",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/673",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "ws",
+      "ghsa": "GHSA-37g9-w4hg-h9qr",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/672",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 7,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-c859-jr93-m5j4",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/671",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "critical",
+      "days": 7,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-ghv9-86vm-4v8m",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/670",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "critical",
+      "days": 7,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-ghv9-86vm-4v8m",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/669",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 7,
+      "pkg": "glob",
+      "ghsa": "GHSA-3g3m-2fjr-6pw4",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/668",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-25mm-r35j-6hgm",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/667",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-25mm-r35j-6hgm",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/666",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 8,
+      "pkg": "glob",
+      "ghsa": "GHSA-qxr8-q827-836c",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/665",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 8,
+      "pkg": "glob",
+      "ghsa": "GHSA-qxr8-q827-836c",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/664",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 26,
+      "pkg": "basic-ftp",
+      "ghsa": "GHSA-r4jh-29pc-gfqr",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/663",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 26,
+      "pkg": "basic-ftp",
+      "ghsa": "GHSA-5pm8-86m8-9m6r",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/662",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 34,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-g3hv-75wg-m249",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/661",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 34,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-g3hv-75wg-m249",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/660",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 41,
+      "pkg": "io.opentelemetry:opentelemetry-api",
+      "ghsa": "GHSA-ccrj-gw8r-854m",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/653",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 42,
+      "pkg": "postcss-selector-parser",
+      "ghsa": "GHSA-rj75-hqrm-r3gf",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/644",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 42,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-w74x-v6f9-j3xg",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/641",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 42,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-xhq7-xmqj-769h",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/640",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 42,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-wjr9-j795-jxcr",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/639",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 42,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-333x-w4r6-6crp",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/638",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 42,
+      "pkg": "postcss-selector-parser",
+      "ghsa": "GHSA-rj75-hqrm-r3gf",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/637",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 42,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-w74x-v6f9-j3xg",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/634",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 42,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-xhq7-xmqj-769h",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/633",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 42,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-wjr9-j795-jxcr",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/632",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 42,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-333x-w4r6-6crp",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/631",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 47,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-rxp7-6hxx-x8q5",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/626",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 47,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-rxp7-6hxx-x8q5",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/625",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 70,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-j6r3-76f7-8jcv",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/567",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 70,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-h3mg-xc3c-68pw",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/566",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 70,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-j6r3-76f7-8jcv",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/561",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 70,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-h3mg-xc3c-68pw",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/560",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 71,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-rpw4-54j3-4h4q",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/556",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 71,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-2vr4-cq9g-pvrc",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/555",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 71,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-rpw4-54j3-4h4q",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/554",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 71,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-2vr4-cq9g-pvrc",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/553",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 98,
+      "pkg": "postcss-selector-parser",
+      "ghsa": "GHSA-w9m9-85wc-3x92",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/517",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 98,
+      "pkg": "postcss-selector-parser",
+      "ghsa": "GHSA-w9m9-85wc-3x92",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/516",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 179,
+      "pkg": "esbuild",
+      "ghsa": "GHSA-g7r4-m6w7-qqqr",
+      "url": "https://github.com/secureidentity/airport-enrollment-service/security/dependabot/399",
+      "repo": "secureidentity/airport-enrollment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 41,
+      "pkg": "io.opentelemetry:opentelemetry-api",
+      "ghsa": "GHSA-ccrj-gw8r-854m",
+      "url": "https://github.com/secureidentity/airport-face-identification-service/security/dependabot/297",
+      "repo": "secureidentity/airport-face-identification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 41,
+      "pkg": "io.opentelemetry:opentelemetry-api",
+      "ghsa": "GHSA-ccrj-gw8r-854m",
+      "url": "https://github.com/secureidentity/airport-face-identification-service/security/dependabot/291",
+      "repo": "secureidentity/airport-face-identification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 41,
+      "pkg": "io.opentelemetry:opentelemetry-api",
+      "ghsa": "GHSA-ccrj-gw8r-854m",
+      "url": "https://github.com/secureidentity/airport-face-identification-service/security/dependabot/277",
+      "repo": "secureidentity/airport-face-identification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 36,
+      "pkg": "io.opentelemetry:opentelemetry-api",
+      "ghsa": "GHSA-ccrj-gw8r-854m",
+      "url": "https://github.com/secureidentity/airport-gallery-job/security/dependabot/148",
+      "repo": "secureidentity/airport-gallery-job"
+    },
+    {
+      "src": "code",
+      "sev": "high",
+      "days": 372,
+      "rule": "java/insecure-trustmanager",
+      "url": "https://github.com/secureidentity/airport-hawaiian-service/security/code-scanning/3",
+      "repo": "secureidentity/airport-hawaiian-service"
+    },
+    {
+      "src": "code",
+      "sev": "high",
+      "days": 372,
+      "rule": "java/insecure-trustmanager",
+      "url": "https://github.com/secureidentity/airport-hawaiian-service/security/code-scanning/2",
+      "repo": "secureidentity/airport-hawaiian-service"
+    },
+    {
+      "src": "code",
+      "sev": "high",
+      "days": 434,
+      "rule": "java/implicit-cast-in-compound-assignment",
+      "url": "https://github.com/secureidentity/airport-hawaiian-service/security/code-scanning/1",
+      "repo": "secureidentity/airport-hawaiian-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 0,
+      "pkg": "tar",
+      "ghsa": "GHSA-5qxq-cgm8-6j7r",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/761",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 0,
+      "pkg": "tar",
+      "ghsa": "GHSA-343g-5v7x-x325",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/760",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 0,
+      "pkg": "tar",
+      "ghsa": "GHSA-9239-v992-p74f",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/759",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 0,
+      "pkg": "glob",
+      "ghsa": "GHSA-c6wh-w8c3-cv3g",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/758",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 0,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-w3gc-668g-rf8f",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/757",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 0,
+      "pkg": "tar",
+      "ghsa": "GHSA-5qxq-cgm8-6j7r",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/756",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 0,
+      "pkg": "tar",
+      "ghsa": "GHSA-343g-5v7x-x325",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/755",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 0,
+      "pkg": "tar",
+      "ghsa": "GHSA-9239-v992-p74f",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/754",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 0,
+      "pkg": "glob",
+      "ghsa": "GHSA-c6wh-w8c3-cv3g",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/753",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 0,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-w3gc-668g-rf8f",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/752",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 5,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-m6qr-m48x-3xhh",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/751",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 5,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-m6qr-m48x-3xhh",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/750",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 6,
+      "pkg": "tar",
+      "ghsa": "GHSA-xm6h-2993-3ch9",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/749",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 6,
+      "pkg": "tar",
+      "ghsa": "GHSA-9hmx-4f52-v64x",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/748",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 6,
+      "pkg": "tar",
+      "ghsa": "GHSA-xm6h-2993-3ch9",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/747",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 6,
+      "pkg": "tar",
+      "ghsa": "GHSA-9hmx-4f52-v64x",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/746",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-wpwg-r92p-fjjh",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/745",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-rgjp-p5j7-w36x",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/744",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-qv2w-fc3h-pm27",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/743",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-p96f-8xj2-g85p",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/742",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-mpg7-vg3p-wc3m",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/741",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-ffhw-4r4q-5cwv",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/740",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-7c32-79xj-j3jp",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/739",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-72fp-85cc-g945",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/738",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-ph3c-p786-j4rp",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/737",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-mhqm-9wj8-w7r4",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/736",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-jmj2-9c5q-vw73",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/735",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-hqgx-p3r3-2cfg",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/734",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-gvrf-jx37-rjv5",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/733",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-6wwr-g865-f46r",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/732",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-4pf9-5fpx-xmr6",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/731",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-3wwj-8j6r-q339",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/730",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-98v3-7xjr-fg83",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/729",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-wpwg-r92p-fjjh",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/728",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-rgjp-p5j7-w36x",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/727",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-qv2w-fc3h-pm27",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/726",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-p96f-8xj2-g85p",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/725",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-mpg7-vg3p-wc3m",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/724",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-ffhw-4r4q-5cwv",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/723",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-7c32-79xj-j3jp",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/722",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-72fp-85cc-g945",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/721",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-ph3c-p786-j4rp",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/720",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-mhqm-9wj8-w7r4",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/719",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-jmj2-9c5q-vw73",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/718",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-hqgx-p3r3-2cfg",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/717",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-gvrf-jx37-rjv5",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/716",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-6wwr-g865-f46r",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/715",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-4pf9-5fpx-xmr6",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/714",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-3wwj-8j6r-q339",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/713",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-98v3-7xjr-fg83",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/712",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "ws",
+      "ghsa": "GHSA-37g9-w4hg-h9qr",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/711",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 7,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-c859-jr93-m5j4",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/710",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "critical",
+      "days": 7,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-ghv9-86vm-4v8m",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/709",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "ws",
+      "ghsa": "GHSA-37g9-w4hg-h9qr",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/708",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 7,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-c859-jr93-m5j4",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/707",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "critical",
+      "days": 7,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-ghv9-86vm-4v8m",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/706",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-25mm-r35j-6hgm",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/705",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-25mm-r35j-6hgm",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/704",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 8,
+      "pkg": "glob",
+      "ghsa": "GHSA-qxr8-q827-836c",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/703",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 8,
+      "pkg": "glob",
+      "ghsa": "GHSA-qxr8-q827-836c",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/702",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 8,
+      "pkg": "glob",
+      "ghsa": "GHSA-3g3m-2fjr-6pw4",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/701",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 8,
+      "pkg": "glob",
+      "ghsa": "GHSA-3g3m-2fjr-6pw4",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/700",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 26,
+      "pkg": "basic-ftp",
+      "ghsa": "GHSA-r4jh-29pc-gfqr",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/699",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 26,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-g3hv-75wg-m249",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/698",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 26,
+      "pkg": "basic-ftp",
+      "ghsa": "GHSA-r4jh-29pc-gfqr",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/697",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 26,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-g3hv-75wg-m249",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/696",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 26,
+      "pkg": "basic-ftp",
+      "ghsa": "GHSA-5pm8-86m8-9m6r",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/695",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 26,
+      "pkg": "basic-ftp",
+      "ghsa": "GHSA-5pm8-86m8-9m6r",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/694",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 41,
+      "pkg": "io.opentelemetry:opentelemetry-api",
+      "ghsa": "GHSA-ccrj-gw8r-854m",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/687",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 43,
+      "pkg": "postcss-selector-parser",
+      "ghsa": "GHSA-rj75-hqrm-r3gf",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/664",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-w74x-v6f9-j3xg",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/658",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-xhq7-xmqj-769h",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/657",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-wjr9-j795-jxcr",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/656",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-333x-w4r6-6crp",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/655",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 43,
+      "pkg": "postcss-selector-parser",
+      "ghsa": "GHSA-rj75-hqrm-r3gf",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/654",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-w74x-v6f9-j3xg",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/648",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-xhq7-xmqj-769h",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/647",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-wjr9-j795-jxcr",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/646",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-333x-w4r6-6crp",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/645",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 47,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-rxp7-6hxx-x8q5",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/644",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 47,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-rxp7-6hxx-x8q5",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/643",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 68,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-j6r3-76f7-8jcv",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/602",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 68,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-h3mg-xc3c-68pw",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/601",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 68,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-j6r3-76f7-8jcv",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/583",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 68,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-h3mg-xc3c-68pw",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/582",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 71,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-rpw4-54j3-4h4q",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/574",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 71,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-2vr4-cq9g-pvrc",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/573",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 71,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-rpw4-54j3-4h4q",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/572",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 71,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-2vr4-cq9g-pvrc",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/571",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 98,
+      "pkg": "postcss-selector-parser",
+      "ghsa": "GHSA-w9m9-85wc-3x92",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/533",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 98,
+      "pkg": "postcss-selector-parser",
+      "ghsa": "GHSA-w9m9-85wc-3x92",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/532",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 179,
+      "pkg": "esbuild",
+      "ghsa": "GHSA-g7r4-m6w7-qqqr",
+      "url": "https://github.com/secureidentity/airport-verification-service/security/dependabot/441",
+      "repo": "secureidentity/airport-verification-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "critical",
+      "days": 6,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-ghv9-86vm-4v8m",
+      "url": "https://github.com/secureidentity/clear-care-bff/security/dependabot/225",
+      "repo": "secureidentity/clear-care-bff"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 36,
+      "pkg": "io.opentelemetry:opentelemetry-api",
+      "ghsa": "GHSA-ccrj-gw8r-854m",
+      "url": "https://github.com/secureidentity/db-purger/security/dependabot/133",
+      "repo": "secureidentity/db-purger"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 36,
+      "pkg": "io.opentelemetry:opentelemetry-api",
+      "ghsa": "GHSA-ccrj-gw8r-854m",
+      "url": "https://github.com/secureidentity/delta-service/security/dependabot/271",
+      "repo": "secureidentity/delta-service"
+    },
+    {
+      "src": "code",
+      "sev": "medium",
+      "days": 428,
+      "rule": "java/unsafe-hostname-verification",
+      "url": "https://github.com/secureidentity/delta-service/security/code-scanning/1",
+      "repo": "secureidentity/delta-service"
+    },
+    {
+      "src": "secret",
+      "sev": "high",
+      "days": 439,
+      "type": "Amazon AWS Access Key ID",
+      "url": "https://github.com/secureidentity/delta-service/security/secret-scanning/2",
+      "repo": "secureidentity/delta-service"
+    },
+    {
+      "src": "secret",
+      "sev": "high",
+      "days": 439,
+      "type": "Amazon AWS Secret Access Key",
+      "url": "https://github.com/secureidentity/delta-service/security/secret-scanning/1",
+      "repo": "secureidentity/delta-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 0,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-w3gc-668g-rf8f",
+      "url": "https://github.com/secureidentity/obelisk-server/security/dependabot/493",
+      "repo": "secureidentity/obelisk-server"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 0,
+      "pkg": "ws",
+      "ghsa": "GHSA-37g9-w4hg-h9qr",
+      "url": "https://github.com/secureidentity/obelisk-server/security/dependabot/492",
+      "repo": "secureidentity/obelisk-server"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 0,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-c859-jr93-m5j4",
+      "url": "https://github.com/secureidentity/obelisk-server/security/dependabot/491",
+      "repo": "secureidentity/obelisk-server"
+    },
+    {
+      "src": "dependabot",
+      "sev": "critical",
+      "days": 0,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-ghv9-86vm-4v8m",
+      "url": "https://github.com/secureidentity/obelisk-server/security/dependabot/490",
+      "repo": "secureidentity/obelisk-server"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 2,
+      "pkg": "glob",
+      "ghsa": "GHSA-c6wh-w8c3-cv3g",
+      "url": "https://github.com/secureidentity/obelisk-server/security/dependabot/489",
+      "repo": "secureidentity/obelisk-server"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 3,
+      "pkg": "dompurify",
+      "ghsa": "GHSA-hrxw-jjj6-2g2j",
+      "url": "https://github.com/secureidentity/obelisk-server/security/dependabot/488",
+      "repo": "secureidentity/obelisk-server"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 3,
+      "pkg": "dompurify",
+      "ghsa": "GHSA-qm7q-q8h9-jg8q",
+      "url": "https://github.com/secureidentity/obelisk-server/security/dependabot/487",
+      "repo": "secureidentity/obelisk-server"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 4,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-m6qr-m48x-3xhh",
+      "url": "https://github.com/secureidentity/obelisk-server/security/dependabot/486",
+      "repo": "secureidentity/obelisk-server"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 8,
+      "pkg": "@hono/node-server",
+      "ghsa": "GHSA-qv5m-9pm6-hqp3",
+      "url": "https://github.com/secureidentity/obelisk-server/security/dependabot/485",
+      "repo": "secureidentity/obelisk-server"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 8,
+      "pkg": "@hono/node-server",
+      "ghsa": "GHSA-jpvv-r467-5p4w",
+      "url": "https://github.com/secureidentity/obelisk-server/security/dependabot/484",
+      "repo": "secureidentity/obelisk-server"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 8,
+      "pkg": "glob",
+      "ghsa": "GHSA-3g3m-2fjr-6pw4",
+      "url": "https://github.com/secureidentity/obelisk-server/security/dependabot/483",
+      "repo": "secureidentity/obelisk-server"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 26,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-g3hv-75wg-m249",
+      "url": "https://github.com/secureidentity/obelisk-server/security/dependabot/476",
+      "repo": "secureidentity/obelisk-server"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 58,
+      "pkg": "katex",
+      "ghsa": "GHSA-238p-pmpm-9mq7",
+      "url": "https://github.com/secureidentity/obelisk-server/security/dependabot/450",
+      "repo": "secureidentity/obelisk-server"
+    },
+    {
+      "src": "secret",
+      "sev": "high",
+      "days": 1164,
+      "type": "Amazon AWS Secret Access Key",
+      "url": "https://github.com/secureidentity/obelisk-server/security/secret-scanning/2",
+      "repo": "secureidentity/obelisk-server"
+    },
+    {
+      "src": "secret",
+      "sev": "high",
+      "days": 1164,
+      "type": "Amazon AWS Access Key ID",
+      "url": "https://github.com/secureidentity/obelisk-server/security/secret-scanning/1",
+      "repo": "secureidentity/obelisk-server"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 29,
+      "pkg": "org.json:json",
+      "ghsa": "GHSA-ghc9-756g-vrcv",
+      "url": "https://github.com/secureidentity/united-service/security/dependabot/137",
+      "repo": "secureidentity/united-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 40,
+      "pkg": "io.opentelemetry:opentelemetry-api",
+      "ghsa": "GHSA-ccrj-gw8r-854m",
+      "url": "https://github.com/secureidentity/united-service/security/dependabot/136",
+      "repo": "secureidentity/united-service"
+    },
+    {
+      "src": "secret",
+      "sev": "high",
+      "days": 420,
+      "type": "Amazon AWS Access Key ID",
+      "url": "https://github.com/secureidentity/united-service/security/secret-scanning/2",
+      "repo": "secureidentity/united-service"
+    },
+    {
+      "src": "secret",
+      "sev": "high",
+      "days": 420,
+      "type": "Amazon AWS Secret Access Key",
+      "url": "https://github.com/secureidentity/united-service/security/secret-scanning/1",
+      "repo": "secureidentity/united-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 39,
+      "pkg": "io.opentelemetry:opentelemetry-api",
+      "ghsa": "GHSA-ccrj-gw8r-854m",
+      "url": "https://github.com/unrestrictedidentity/billing-gateway-service/security/dependabot/93",
+      "repo": "unrestrictedidentity/billing-gateway-service"
+    },
+    {
+      "src": "secret",
+      "sev": "high",
+      "days": 447,
+      "type": "Stripe Webhook Signing Secret",
+      "url": "https://github.com/unrestrictedidentity/billing-gateway-service/security/secret-scanning/4",
+      "repo": "unrestrictedidentity/billing-gateway-service"
+    },
+    {
+      "src": "secret",
+      "sev": "high",
+      "days": 447,
+      "type": "Stripe Test API Secret Key",
+      "url": "https://github.com/unrestrictedidentity/billing-gateway-service/security/secret-scanning/1",
+      "repo": "unrestrictedidentity/billing-gateway-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 1,
+      "pkg": "glob",
+      "ghsa": "GHSA-c6wh-w8c3-cv3g",
+      "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/368",
+      "repo": "unrestrictedidentity/clearme-api"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 1,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-w3gc-668g-rf8f",
+      "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/367",
+      "repo": "unrestrictedidentity/clearme-api"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 1,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-c859-jr93-m5j4",
+      "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/366",
+      "repo": "unrestrictedidentity/clearme-api"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 3,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-m6qr-m48x-3xhh",
+      "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/365",
+      "repo": "unrestrictedidentity/clearme-api"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 5,
+      "pkg": "fast-xml-parser",
+      "ghsa": "GHSA-7cfw-w2rf-f3jc",
+      "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/364",
+      "repo": "unrestrictedidentity/clearme-api"
+    },
+    {
+      "src": "dependabot",
+      "sev": "critical",
+      "days": 7,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-ghv9-86vm-4v8m",
+      "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/363",
+      "repo": "unrestrictedidentity/clearme-api"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 27,
+      "pkg": "fast-xml-parser",
+      "ghsa": "GHSA-474x-hrwr-fgx4",
+      "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/362",
+      "repo": "unrestrictedidentity/clearme-api"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 33,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-g3hv-75wg-m249",
+      "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/361",
+      "repo": "unrestrictedidentity/clearme-api"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 35,
+      "pkg": "decode-uri-component",
+      "ghsa": "GHSA-qr28-fpjm-wq7f",
+      "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/359",
+      "repo": "unrestrictedidentity/clearme-api"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-w74x-v6f9-j3xg",
+      "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/355",
+      "repo": "unrestrictedidentity/clearme-api"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-xhq7-xmqj-769h",
+      "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/354",
+      "repo": "unrestrictedidentity/clearme-api"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-wjr9-j795-jxcr",
+      "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/353",
+      "repo": "unrestrictedidentity/clearme-api"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-333x-w4r6-6crp",
+      "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/352",
+      "repo": "unrestrictedidentity/clearme-api"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 99,
+      "pkg": "decode-uri-component",
+      "ghsa": "GHSA-vcc3-ghjq-m6fr",
+      "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/286",
+      "repo": "unrestrictedidentity/clearme-api"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 168,
+      "pkg": "esbuild",
+      "ghsa": "GHSA-g7r4-m6w7-qqqr",
+      "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/248",
+      "repo": "unrestrictedidentity/clearme-api"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 41,
+      "pkg": "io.opentelemetry:opentelemetry-api",
+      "ghsa": "GHSA-ccrj-gw8r-854m",
+      "url": "https://github.com/unrestrictedidentity/concierge-service/security/dependabot/95",
+      "repo": "unrestrictedidentity/concierge-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-cf2h-pxjq-68xw",
+      "url": "https://github.com/unrestrictedidentity/hours-and-airport-lane-operations-service/security/dependabot/219",
+      "repo": "unrestrictedidentity/hours-and-airport-lane-operations-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 39,
+      "pkg": "io.opentelemetry:opentelemetry-api",
+      "ghsa": "GHSA-ccrj-gw8r-854m",
+      "url": "https://github.com/unrestrictedidentity/mobile-proxy/security/dependabot/238",
+      "repo": "unrestrictedidentity/mobile-proxy"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 0,
+      "pkg": "glob",
+      "ghsa": "GHSA-c6wh-w8c3-cv3g",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/dependabot/947",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 7,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-c859-jr93-m5j4",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/dependabot/922",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 8,
+      "pkg": "glob",
+      "ghsa": "GHSA-qxr8-q827-836c",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/dependabot/920",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 15,
+      "pkg": "i18next",
+      "ghsa": "GHSA-6jcc-5g8w-32mx",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/dependabot/918",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 26,
+      "pkg": "basic-ftp",
+      "ghsa": "GHSA-5pm8-86m8-9m6r",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/dependabot/894",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 34,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-g3hv-75wg-m249",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/dependabot/892",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 43,
+      "pkg": "zod",
+      "ghsa": "GHSA-mrhx-c7xc-m3w5",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/dependabot/862",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 179,
+      "pkg": "esbuild",
+      "ghsa": "GHSA-g7r4-m6w7-qqqr",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/dependabot/540",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "code",
+      "sev": "medium",
+      "days": 417,
+      "rule": "actions/missing-workflow-permissions",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/10",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "code",
+      "sev": "medium",
+      "days": 420,
+      "rule": "actions/missing-workflow-permissions",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/9",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "code",
+      "sev": "high",
+      "days": 546,
+      "rule": "actions/untrusted-checkout/high",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/8",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "code",
+      "sev": "medium",
+      "days": 546,
+      "rule": "actions/missing-workflow-permissions",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/7",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "code",
+      "sev": "medium",
+      "days": 546,
+      "rule": "actions/missing-workflow-permissions",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/5",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "code",
+      "sev": "medium",
+      "days": 546,
+      "rule": "actions/missing-workflow-permissions",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/4",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "code",
+      "sev": "medium",
+      "days": 546,
+      "rule": "actions/missing-workflow-permissions",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/3",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "code",
+      "sev": "medium",
+      "days": 546,
+      "rule": "actions/missing-workflow-permissions",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/2",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "code",
+      "sev": "medium",
+      "days": 546,
+      "rule": "actions/missing-workflow-permissions",
+      "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/1",
+      "repo": "unrestrictedidentity/myclearme"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 1,
+      "pkg": "tar",
+      "ghsa": "GHSA-5qxq-cgm8-6j7r",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/407",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 1,
+      "pkg": "tar",
+      "ghsa": "GHSA-343g-5v7x-x325",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/406",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 1,
+      "pkg": "glob",
+      "ghsa": "GHSA-c6wh-w8c3-cv3g",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/404",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 1,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-w3gc-668g-rf8f",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/403",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 5,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-m6qr-m48x-3xhh",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/402",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-wpwg-r92p-fjjh",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/399",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-rgjp-p5j7-w36x",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/398",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-qv2w-fc3h-pm27",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/397",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-p96f-8xj2-g85p",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/396",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-mpg7-vg3p-wc3m",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/395",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-ffhw-4r4q-5cwv",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/394",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-7c32-79xj-j3jp",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/393",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-ph3c-p786-j4rp",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/391",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-mhqm-9wj8-w7r4",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/390",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-jmj2-9c5q-vw73",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/389",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-hqgx-p3r3-2cfg",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/388",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-gvrf-jx37-rjv5",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/387",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-6wwr-g865-f46r",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/386",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-4pf9-5fpx-xmr6",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/385",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-3wwj-8j6r-q339",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/384",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-98v3-7xjr-fg83",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/383",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 7,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-c859-jr93-m5j4",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/381",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "critical",
+      "days": 7,
+      "pkg": "cross-spawn",
+      "ghsa": "GHSA-ghv9-86vm-4v8m",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/380",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "high",
+      "days": 7,
+      "pkg": "tar",
+      "ghsa": "GHSA-25mm-r35j-6hgm",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/378",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 8,
+      "pkg": "glob",
+      "ghsa": "GHSA-qxr8-q827-836c",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/377",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 26,
+      "pkg": "basic-ftp",
+      "ghsa": "GHSA-5pm8-86m8-9m6r",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/374",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 34,
+      "pkg": "minimatch",
+      "ghsa": "GHSA-g3hv-75wg-m249",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/373",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 40,
+      "pkg": "io.opentelemetry:opentelemetry-api",
+      "ghsa": "GHSA-ccrj-gw8r-854m",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/369",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 43,
+      "pkg": "postcss-selector-parser",
+      "ghsa": "GHSA-rj75-hqrm-r3gf",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/363",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-w74x-v6f9-j3xg",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/362",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-xhq7-xmqj-769h",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/361",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-wjr9-j795-jxcr",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/360",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 43,
+      "pkg": "fast-uri",
+      "ghsa": "GHSA-333x-w4r6-6crp",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/359",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 68,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-j6r3-76f7-8jcv",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/324",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 68,
+      "pkg": "brace-expansion",
+      "ghsa": "GHSA-q2hr-2g5m-vwhr",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/322",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 68,
+      "pkg": "brace-expansion",
+      "ghsa": "GHSA-q2hr-2g5m-vwhr",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/321",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 68,
+      "pkg": "brace-expansion",
+      "ghsa": "GHSA-q2hr-2g5m-vwhr",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/320",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 71,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-rpw4-54j3-4h4q",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/309",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "medium",
+      "days": 71,
+      "pkg": "ip-address",
+      "ghsa": "GHSA-2vr4-cq9g-pvrc",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/308",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 98,
+      "pkg": "postcss-selector-parser",
+      "ghsa": "GHSA-w9m9-85wc-3x92",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/277",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    },
+    {
+      "src": "dependabot",
+      "sev": "low",
+      "days": 179,
+      "pkg": "esbuild",
+      "ghsa": "GHSA-g7r4-m6w7-qqqr",
+      "url": "https://github.com/unrestrictedidentity/subscription-payment-service/security/dependabot/197",
+      "repo": "unrestrictedidentity/subscription-payment-service"
+    }
+  ]
+}

@@ -1,0 +1,2249 @@
+{
+  "fetchedAt": "2026-09-24T14:17:05Z",
+  "sla": {
+    "critical": 7,
+    "high": 14,
+    "medium": 90,
+    "low": 120,
+    "confirmed": {
+      "critical": true,
+      "high": true,
+      "medium": true,
+      "low": true
+    }
+  },
+  "slaSummary": {
+    "bySeverity": [
+      {
+        "key": "critical",
+        "limit": 7,
+        "confirmed": true,
+        "total": 32,
+        "within": 21,
+        "breached": 11,
+        "worstDays": 21,
+        "repos": 1
+      },
+      {
+        "key": "high",
+        "limit": 14,
+        "confirmed": true,
+        "total": 96,
+        "within": 16,
+        "breached": 80,
+        "worstDays": 56,
+        "repos": 4
+      },
+      {
+        "key": "medium",
+        "limit": 90,
+        "confirmed": true,
+        "total": 141,
+        "within": 118,
+        "breached": 23,
+        "worstDays": 761,
+        "repos": 3
+      },
+      {
+        "key": "low",
+        "limit": 120,
+        "confirmed": true,
+        "total": 31,
+        "within": 26,
+        "breached": 5,
+        "worstDays": 554,
+        "repos": 4
+      }
+    ],
+    "scored": {
+      "total": 128,
+      "within": 37,
+      "breached": 91
+    },
+    "breachedRepos": [
+      {
+        "repo": "secureidentity/tdc-selection-service",
+        "jira": "SP-4511",
+        "breached": 10,
+        "worstDays": 56,
+        "worst": {
+          "sev": "high",
+          "days": 56,
+          "pkg": "org.eclipse.jetty:jetty-security",
+          "ghsa": "GHSA-2fvj-hgj9-j2gr",
+          "url": "https://github.com/secureidentity/tdc-selection-service/security/dependabot/93"
+        }
+      },
+      {
+        "repo": "secureidentity/camp-bff",
+        "jira": "SP-4390",
+        "breached": 60,
+        "worstDays": 42,
+        "worst": {
+          "sev": "high",
+          "days": 42,
+          "pkg": "org.apache.httpcomponents.core5:httpcore5",
+          "ghsa": "GHSA-hf6x-8p5f-cgmf",
+          "url": "https://github.com/secureidentity/camp-bff/security/dependabot/475"
+        }
+      },
+      {
+        "repo": "unrestrictedidentity/clearme-api",
+        "jira": "SP-4514",
+        "breached": 17,
+        "worstDays": 21,
+        "worst": {
+          "sev": "high",
+          "days": 21,
+          "pkg": "fast-uri",
+          "ghsa": "GHSA-fph4-wmhf-6fwf",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/297"
+        }
+      },
+      {
+        "repo": "secureidentity/clear-care-bff",
+        "jira": "SP-4389",
+        "breached": 4,
+        "worstDays": 21,
+        "worst": {
+          "sev": "high",
+          "days": 21,
+          "pkg": "fast-uri",
+          "ghsa": "GHSA-5jgf-p345-68v8",
+          "url": "https://github.com/secureidentity/clear-care-bff/security/dependabot/144"
+        }
+      }
+    ],
+    "secrets": {
+      "overSla": 8,
+      "worstDays": 1087,
+      "repos": 4
+    },
+    "code": {
+      "breached": 48
+    }
+  },
+  "repos": [
+    {
+      "repo": "secureidentity/camp-bff",
+      "jira": "SP-4390",
+      "critical": 12,
+      "high": 66,
+      "medium": 102,
+      "low": 6,
+      "total": 186,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2025-10-02T22:16:14Z",
+      "topPackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "count": 18
+        },
+        {
+          "name": "io.micrometer:micrometer-core",
+          "count": 12
+        },
+        {
+          "name": "org.bouncycastle:bcprov-jdk18on",
+          "count": 12
+        }
+      ],
+      "sla": [
+        {
+          "key": "critical",
+          "limit": 7,
+          "total": 12,
+          "within": 12,
+          "breached": 0,
+          "worstDays": 6
+        },
+        {
+          "key": "high",
+          "limit": 14,
+          "total": 66,
+          "within": 6,
+          "breached": 60,
+          "worstDays": 42
+        },
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 102,
+          "within": 82,
+          "breached": 20,
+          "worstDays": 356
+        },
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 6,
+          "within": 6,
+          "breached": 0,
+          "worstDays": 70
+        }
+      ],
+      "breaches": [
+        {
+          "sev": "medium",
+          "days": 356,
+          "pkg": "com.squareup.okio:okio",
+          "ghsa": "GHSA-w33c-445m-f8w7",
+          "url": "https://github.com/secureidentity/camp-bff/security/dependabot/28"
+        },
+        {
+          "sev": "medium",
+          "days": 215,
+          "pkg": "org.apache.avro:avro-compiler",
+          "ghsa": "GHSA-rp46-r563-jrc7",
+          "url": "https://github.com/secureidentity/camp-bff/security/dependabot/88"
+        },
+        {
+          "sev": "medium",
+          "days": 215,
+          "pkg": "org.apache.avro:avro-compiler",
+          "ghsa": "GHSA-rp46-r563-jrc7",
+          "url": "https://github.com/secureidentity/camp-bff/security/dependabot/87"
+        },
+        {
+          "sev": "medium",
+          "days": 215,
+          "pkg": "org.apache.avro:avro-compiler",
+          "ghsa": "GHSA-rp46-r563-jrc7",
+          "url": "https://github.com/secureidentity/camp-bff/security/dependabot/86"
+        },
+        {
+          "sev": "medium",
+          "days": 204,
+          "pkg": "org.jboss.resteasy:resteasy-multipart-provider",
+          "ghsa": "GHSA-2c6g-pfx3-w7h8",
+          "url": "https://github.com/secureidentity/camp-bff/security/dependabot/108"
+        }
+      ],
+      "breachesScored": [
+        {
+          "sev": "high",
+          "days": 42,
+          "pkg": "org.apache.httpcomponents.core5:httpcore5",
+          "ghsa": "GHSA-hf6x-8p5f-cgmf",
+          "url": "https://github.com/secureidentity/camp-bff/security/dependabot/475"
+        },
+        {
+          "sev": "high",
+          "days": 42,
+          "pkg": "io.micrometer:micrometer-core",
+          "ghsa": "GHSA-g3pr-3p32-fp23",
+          "url": "https://github.com/secureidentity/camp-bff/security/dependabot/474"
+        },
+        {
+          "sev": "high",
+          "days": 42,
+          "pkg": "io.micrometer:micrometer-core",
+          "ghsa": "GHSA-w737-wx49-qj23",
+          "url": "https://github.com/secureidentity/camp-bff/security/dependabot/473"
+        },
+        {
+          "sev": "high",
+          "days": 42,
+          "pkg": "io.netty:netty-codec-http2",
+          "ghsa": "GHSA-93wv-jw9v-4972",
+          "url": "https://github.com/secureidentity/camp-bff/security/dependabot/472"
+        },
+        {
+          "sev": "high",
+          "days": 42,
+          "pkg": "org.eclipse.jetty:jetty-security",
+          "ghsa": "GHSA-2fvj-hgj9-j2gr",
+          "url": "https://github.com/secureidentity/camp-bff/security/dependabot/470"
+        }
+      ],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 1,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 1,
+        "tools": [
+          "CodeQL"
+        ],
+        "oldest": "2025-10-02T22:17:46Z",
+        "topRules": [
+          {
+            "id": "java/xss",
+            "sev": "high",
+            "count": 1
+          }
+        ],
+        "sla": [
+          {
+            "key": "high",
+            "limit": 14,
+            "total": 1,
+            "within": 0,
+            "breached": 1,
+            "worstDays": 356
+          }
+        ],
+        "breaches": [
+          {
+            "sev": "high",
+            "days": 356,
+            "pkg": "java/xss",
+            "ghsa": null,
+            "url": "https://github.com/secureidentity/camp-bff/security/code-scanning/1"
+          }
+        ]
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "unrestrictedidentity/clearme-api",
+      "jira": "SP-4514",
+      "critical": 11,
+      "high": 7,
+      "medium": 8,
+      "low": 1,
+      "total": 27,
+      "ecosystems": [
+        "npm"
+      ],
+      "oldest": "2024-08-23T23:53:34Z",
+      "topPackages": [
+        {
+          "name": "orval",
+          "count": 12
+        },
+        {
+          "name": "fast-uri",
+          "count": 4
+        },
+        {
+          "name": "@faker-js/faker",
+          "count": 1
+        }
+      ],
+      "sla": [
+        {
+          "key": "critical",
+          "limit": 7,
+          "total": 11,
+          "within": 0,
+          "breached": 11,
+          "worstDays": 21
+        },
+        {
+          "key": "high",
+          "limit": 14,
+          "total": 7,
+          "within": 1,
+          "breached": 6,
+          "worstDays": 21
+        },
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 8,
+          "within": 6,
+          "breached": 2,
+          "worstDays": 761
+        },
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 92
+        }
+      ],
+      "breaches": [
+        {
+          "sev": "medium",
+          "days": 761,
+          "pkg": "micromatch",
+          "ghsa": "GHSA-952p-6rrq-rcjv",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/86"
+        },
+        {
+          "sev": "medium",
+          "days": 123,
+          "pkg": "uuid",
+          "ghsa": "GHSA-w5hq-g745-h8pq",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/224"
+        },
+        {
+          "sev": "high",
+          "days": 21,
+          "pkg": "fast-uri",
+          "ghsa": "GHSA-fph4-wmhf-6fwf",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/297"
+        },
+        {
+          "sev": "high",
+          "days": 21,
+          "pkg": "@faker-js/faker",
+          "ghsa": "GHSA-qxc2-j82w-r537",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/295"
+        },
+        {
+          "sev": "high",
+          "days": 21,
+          "pkg": "fast-uri",
+          "ghsa": "GHSA-5jgf-p345-68v8",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/294"
+        }
+      ],
+      "breachesScored": [
+        {
+          "sev": "high",
+          "days": 21,
+          "pkg": "fast-uri",
+          "ghsa": "GHSA-fph4-wmhf-6fwf",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/297"
+        },
+        {
+          "sev": "high",
+          "days": 21,
+          "pkg": "@faker-js/faker",
+          "ghsa": "GHSA-qxc2-j82w-r537",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/295"
+        },
+        {
+          "sev": "high",
+          "days": 21,
+          "pkg": "fast-uri",
+          "ghsa": "GHSA-5jgf-p345-68v8",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/294"
+        },
+        {
+          "sev": "high",
+          "days": 21,
+          "pkg": "orval",
+          "ghsa": "GHSA-cxq5-97v7-87j8",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/292"
+        },
+        {
+          "sev": "critical",
+          "days": 21,
+          "pkg": "orval",
+          "ghsa": "GHSA-6mr6-jvcr-2f25",
+          "url": "https://github.com/unrestrictedidentity/clearme-api/security/dependabot/290"
+        }
+      ],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "secureidentity/tdc-selection-service",
+      "jira": "SP-4511",
+      "critical": 2,
+      "high": 11,
+      "medium": 15,
+      "low": 1,
+      "total": 29,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-06-25T20:09:21Z",
+      "topPackages": [
+        {
+          "name": "io.netty:netty-codec-http",
+          "count": 3
+        },
+        {
+          "name": "io.micrometer:micrometer-core",
+          "count": 2
+        },
+        {
+          "name": "org.bouncycastle:bcprov-jdk18on",
+          "count": 2
+        }
+      ],
+      "sla": [
+        {
+          "key": "critical",
+          "limit": 7,
+          "total": 2,
+          "within": 2,
+          "breached": 0,
+          "worstDays": 6
+        },
+        {
+          "key": "high",
+          "limit": 14,
+          "total": 11,
+          "within": 1,
+          "breached": 10,
+          "worstDays": 56
+        },
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 15,
+          "within": 15,
+          "breached": 0,
+          "worstDays": 90
+        },
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 70
+        }
+      ],
+      "breaches": [
+        {
+          "sev": "high",
+          "days": 56,
+          "pkg": "org.eclipse.jetty:jetty-security",
+          "ghsa": "GHSA-2fvj-hgj9-j2gr",
+          "url": "https://github.com/secureidentity/tdc-selection-service/security/dependabot/93"
+        },
+        {
+          "sev": "high",
+          "days": 56,
+          "pkg": "io.netty:netty-codec",
+          "ghsa": "GHSA-558v-64gr-wgg4",
+          "url": "https://github.com/secureidentity/tdc-selection-service/security/dependabot/91"
+        },
+        {
+          "sev": "high",
+          "days": 56,
+          "pkg": "io.netty:netty-codec-http",
+          "ghsa": "GHSA-jppx-w49h-x2qq",
+          "url": "https://github.com/secureidentity/tdc-selection-service/security/dependabot/86"
+        },
+        {
+          "sev": "high",
+          "days": 56,
+          "pkg": "io.netty:netty-codec-http",
+          "ghsa": "GHSA-mvh2-crg5-v77c",
+          "url": "https://github.com/secureidentity/tdc-selection-service/security/dependabot/85"
+        },
+        {
+          "sev": "high",
+          "days": 56,
+          "pkg": "io.netty:netty-codec-http",
+          "ghsa": "GHSA-6jqx-86gh-f27w",
+          "url": "https://github.com/secureidentity/tdc-selection-service/security/dependabot/84"
+        }
+      ],
+      "breachesScored": [
+        {
+          "sev": "high",
+          "days": 56,
+          "pkg": "org.eclipse.jetty:jetty-security",
+          "ghsa": "GHSA-2fvj-hgj9-j2gr",
+          "url": "https://github.com/secureidentity/tdc-selection-service/security/dependabot/93"
+        },
+        {
+          "sev": "high",
+          "days": 56,
+          "pkg": "io.netty:netty-codec",
+          "ghsa": "GHSA-558v-64gr-wgg4",
+          "url": "https://github.com/secureidentity/tdc-selection-service/security/dependabot/91"
+        },
+        {
+          "sev": "high",
+          "days": 56,
+          "pkg": "io.netty:netty-codec-http",
+          "ghsa": "GHSA-jppx-w49h-x2qq",
+          "url": "https://github.com/secureidentity/tdc-selection-service/security/dependabot/86"
+        },
+        {
+          "sev": "high",
+          "days": 56,
+          "pkg": "io.netty:netty-codec-http",
+          "ghsa": "GHSA-mvh2-crg5-v77c",
+          "url": "https://github.com/secureidentity/tdc-selection-service/security/dependabot/85"
+        },
+        {
+          "sev": "high",
+          "days": 56,
+          "pkg": "io.netty:netty-codec-http",
+          "ghsa": "GHSA-6jqx-86gh-f27w",
+          "url": "https://github.com/secureidentity/tdc-selection-service/security/dependabot/84"
+        }
+      ],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "secureidentity/ivs-gateway",
+      "jira": "SP-4387,SP-4508",
+      "critical": 2,
+      "high": 2,
+      "medium": 0,
+      "low": 0,
+      "total": 4,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-09-18T18:59:41Z",
+      "topPackages": [
+        {
+          "name": "org.bouncycastle:bcprov-jdk18on",
+          "count": 4
+        }
+      ],
+      "sla": [
+        {
+          "key": "critical",
+          "limit": 7,
+          "total": 2,
+          "within": 2,
+          "breached": 0,
+          "worstDays": 5
+        },
+        {
+          "key": "high",
+          "limit": 14,
+          "total": 2,
+          "within": 2,
+          "breached": 0,
+          "worstDays": 5
+        }
+      ],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "unrestrictedidentity/mobile-proxy",
+      "jira": "SP-4637",
+      "critical": 1,
+      "high": 1,
+      "medium": 2,
+      "low": 0,
+      "total": 4,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-07-27T20:58:31Z",
+      "topPackages": [
+        {
+          "name": "org.bouncycastle:bcprov-jdk18on",
+          "count": 2
+        }
+      ],
+      "sla": [
+        {
+          "key": "critical",
+          "limit": 7,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 5
+        },
+        {
+          "key": "high",
+          "limit": 14,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 5
+        },
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 2,
+          "within": 2,
+          "breached": 0,
+          "worstDays": 58
+        }
+      ],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "secureidentity/airport-gallery-job",
+      "jira": "SP-4502",
+      "critical": 1,
+      "high": 1,
+      "medium": 0,
+      "low": 1,
+      "total": 3,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2025-03-18T16:37:49Z",
+      "topPackages": [
+        {
+          "name": "org.bouncycastle:bcprov-jdk18on",
+          "count": 2
+        }
+      ],
+      "sla": [
+        {
+          "key": "critical",
+          "limit": 7,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 5
+        },
+        {
+          "key": "high",
+          "limit": 14,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 5
+        },
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 1,
+          "within": 0,
+          "breached": 1,
+          "worstDays": 554
+        }
+      ],
+      "breaches": [
+        {
+          "sev": "low",
+          "days": 554,
+          "pkg": "org.keycloak:keycloak-core",
+          "ghsa": "GHSA-q4xq-445g-g6ch",
+          "url": "https://github.com/secureidentity/airport-gallery-job/security/dependabot/30"
+        }
+      ],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "secureidentity/airport-member-photo-service",
+      "jira": "SP-4477,SP-4504",
+      "critical": 1,
+      "high": 1,
+      "medium": 0,
+      "low": 0,
+      "total": 2,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-09-18T18:51:46Z",
+      "topPackages": [
+        {
+          "name": "org.bouncycastle:bcprov-jdk18on",
+          "count": 2
+        }
+      ],
+      "sla": [
+        {
+          "key": "critical",
+          "limit": 7,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 5
+        },
+        {
+          "key": "high",
+          "limit": 14,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 5
+        }
+      ],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "secureidentity/db-purger",
+      "jira": "SP-4507",
+      "critical": 1,
+      "high": 1,
+      "medium": 0,
+      "low": 0,
+      "total": 2,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-09-18T18:51:13Z",
+      "topPackages": [
+        {
+          "name": "org.bouncycastle:bcprov-jdk18on",
+          "count": 2
+        }
+      ],
+      "sla": [
+        {
+          "key": "critical",
+          "limit": 7,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 5
+        },
+        {
+          "key": "high",
+          "limit": 14,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 5
+        }
+      ],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "secureidentity/zendesk-gateway",
+      "jira": "SP-4600",
+      "critical": 1,
+      "high": 1,
+      "medium": 0,
+      "low": 0,
+      "total": 2,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-09-18T19:05:05Z",
+      "topPackages": [
+        {
+          "name": "org.bouncycastle:bcprov-jdk18on",
+          "count": 2
+        }
+      ],
+      "sla": [
+        {
+          "key": "critical",
+          "limit": 7,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 5
+        },
+        {
+          "key": "high",
+          "limit": 14,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 5
+        }
+      ],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "secureidentity/clear-care-bff",
+      "jira": "SP-4389",
+      "critical": 0,
+      "high": 5,
+      "medium": 2,
+      "low": 1,
+      "total": 8,
+      "ecosystems": [
+        "maven",
+        "npm"
+      ],
+      "oldest": "2026-06-12T23:54:18Z",
+      "topPackages": [
+        {
+          "name": "fast-uri",
+          "count": 4
+        },
+        {
+          "name": "js-yaml",
+          "count": 1
+        }
+      ],
+      "sla": [
+        {
+          "key": "high",
+          "limit": 14,
+          "total": 5,
+          "within": 1,
+          "breached": 4,
+          "worstDays": 21
+        },
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 2,
+          "within": 2,
+          "breached": 0,
+          "worstDays": 58
+        },
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 1,
+          "within": 1,
+          "breached": 0,
+          "worstDays": 103
+        }
+      ],
+      "breaches": [
+        {
+          "sev": "high",
+          "days": 21,
+          "pkg": "fast-uri",
+          "ghsa": "GHSA-5jgf-p345-68v8",
+          "url": "https://github.com/secureidentity/clear-care-bff/security/dependabot/144"
+        },
+        {
+          "sev": "high",
+          "days": 21,
+          "pkg": "fast-uri",
+          "ghsa": "GHSA-f65p-4m7j-42xc",
+          "url": "https://github.com/secureidentity/clear-care-bff/security/dependabot/143"
+        },
+        {
+          "sev": "high",
+          "days": 21,
+          "pkg": "fast-uri",
+          "ghsa": "GHSA-fph4-wmhf-6fwf",
+          "url": "https://github.com/secureidentity/clear-care-bff/security/dependabot/142"
+        },
+        {
+          "sev": "high",
+          "days": 21,
+          "pkg": "fast-uri",
+          "ghsa": "GHSA-jqff-g426-hqxp",
+          "url": "https://github.com/secureidentity/clear-care-bff/security/dependabot/141"
+        }
+      ],
+      "breachesScored": [
+        {
+          "sev": "high",
+          "days": 21,
+          "pkg": "fast-uri",
+          "ghsa": "GHSA-5jgf-p345-68v8",
+          "url": "https://github.com/secureidentity/clear-care-bff/security/dependabot/144"
+        },
+        {
+          "sev": "high",
+          "days": 21,
+          "pkg": "fast-uri",
+          "ghsa": "GHSA-f65p-4m7j-42xc",
+          "url": "https://github.com/secureidentity/clear-care-bff/security/dependabot/143"
+        },
+        {
+          "sev": "high",
+          "days": 21,
+          "pkg": "fast-uri",
+          "ghsa": "GHSA-fph4-wmhf-6fwf",
+          "url": "https://github.com/secureidentity/clear-care-bff/security/dependabot/142"
+        },
+        {
+          "sev": "high",
+          "days": 21,
+          "pkg": "fast-uri",
+          "ghsa": "GHSA-jqff-g426-hqxp",
+          "url": "https://github.com/secureidentity/clear-care-bff/security/dependabot/141"
+        }
+      ],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "secureidentity/airport-face-identification-service",
+      "jira": "SP-4469",
+      "critical": 0,
+      "high": 0,
+      "medium": 4,
+      "low": 0,
+      "total": 4,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-07-28T16:49:58Z",
+      "topPackages": [],
+      "sla": [
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 4,
+          "within": 4,
+          "breached": 0,
+          "worstDays": 57
+        }
+      ],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "secureidentity/airport-enrollment-service",
+      "jira": "SP-4470",
+      "critical": 0,
+      "high": 0,
+      "medium": 3,
+      "low": 5,
+      "total": 8,
+      "ecosystems": [
+        "maven",
+        "npm"
+      ],
+      "oldest": "2026-06-12T22:09:11Z",
+      "topPackages": [],
+      "sla": [
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 3,
+          "within": 3,
+          "breached": 0,
+          "worstDays": 57
+        },
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 5,
+          "within": 5,
+          "breached": 0,
+          "worstDays": 103
+        }
+      ],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "secureidentity/airport-verification-service",
+      "jira": "SP-4392,SP-4505",
+      "critical": 0,
+      "high": 0,
+      "medium": 2,
+      "low": 5,
+      "total": 7,
+      "ecosystems": [
+        "maven",
+        "npm"
+      ],
+      "oldest": "2026-06-12T22:13:01Z",
+      "topPackages": [],
+      "sla": [
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 2,
+          "within": 2,
+          "breached": 0,
+          "worstDays": 57
+        },
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 5,
+          "within": 5,
+          "breached": 0,
+          "worstDays": 103
+        }
+      ],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "unrestrictedidentity/hours-and-airport-lane-operations-service",
+      "jira": "SP-4601",
+      "critical": 0,
+      "high": 0,
+      "medium": 2,
+      "low": 0,
+      "total": 2,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-08-13T18:48:02Z",
+      "topPackages": [],
+      "sla": [
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 2,
+          "within": 2,
+          "breached": 0,
+          "worstDays": 41
+        }
+      ],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 1,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 1,
+        "tools": [
+          "CodeQL"
+        ],
+        "oldest": "2026-08-17T20:11:57Z",
+        "topRules": [
+          {
+            "id": "py/clear-text-logging-sensitive-data",
+            "sev": "high",
+            "count": 1
+          }
+        ],
+        "sla": [
+          {
+            "key": "high",
+            "limit": 14,
+            "total": 1,
+            "within": 0,
+            "breached": 1,
+            "worstDays": 37
+          }
+        ],
+        "breaches": [
+          {
+            "sev": "high",
+            "days": 37,
+            "pkg": "py/clear-text-logging-sensitive-data",
+            "ghsa": null,
+            "url": "https://github.com/unrestrictedidentity/hours-and-airport-lane-operations-service/security/code-scanning/9"
+          }
+        ]
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "unrestrictedidentity/myclearme",
+      "jira": "SP-4393",
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 2,
+      "total": 3,
+      "ecosystems": [
+        "npm"
+      ],
+      "oldest": "2025-10-07T19:04:25Z",
+      "topPackages": [],
+      "sla": [
+        {
+          "key": "medium",
+          "limit": 90,
+          "total": 1,
+          "within": 0,
+          "breached": 1,
+          "worstDays": 125
+        },
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 2,
+          "within": 1,
+          "breached": 1,
+          "worstDays": 351
+        }
+      ],
+      "breaches": [
+        {
+          "sev": "low",
+          "days": 351,
+          "pkg": "on-headers",
+          "ghsa": "GHSA-76c9-3jph-rj3q",
+          "url": "https://github.com/unrestrictedidentity/myclearme/security/dependabot/180"
+        },
+        {
+          "sev": "medium",
+          "days": 125,
+          "pkg": "uuid",
+          "ghsa": "GHSA-w5hq-g745-h8pq",
+          "url": "https://github.com/unrestrictedidentity/myclearme/security/dependabot/524"
+        }
+      ],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 4,
+        "medium": 8,
+        "low": 0,
+        "quality": 0,
+        "total": 12,
+        "tools": [
+          "CodeQL"
+        ],
+        "oldest": "2025-06-11T15:14:32Z",
+        "topRules": [
+          {
+            "id": "actions/missing-workflow-permissions",
+            "sev": "medium",
+            "count": 8
+          },
+          {
+            "id": "js/insecure-randomness",
+            "sev": "high",
+            "count": 2
+          },
+          {
+            "id": "actions/untrusted-checkout/high",
+            "sev": "high",
+            "count": 1
+          }
+        ],
+        "sla": [
+          {
+            "key": "high",
+            "limit": 14,
+            "total": 4,
+            "within": 0,
+            "breached": 4,
+            "worstDays": 469
+          },
+          {
+            "key": "medium",
+            "limit": 90,
+            "total": 8,
+            "within": 0,
+            "breached": 8,
+            "worstDays": 469
+          }
+        ],
+        "breaches": [
+          {
+            "sev": "high",
+            "days": 469,
+            "pkg": "actions/untrusted-checkout/high",
+            "ghsa": null,
+            "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/8"
+          },
+          {
+            "sev": "medium",
+            "days": 469,
+            "pkg": "actions/missing-workflow-permissions",
+            "ghsa": null,
+            "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/7"
+          },
+          {
+            "sev": "medium",
+            "days": 469,
+            "pkg": "actions/missing-workflow-permissions",
+            "ghsa": null,
+            "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/5"
+          },
+          {
+            "sev": "medium",
+            "days": 469,
+            "pkg": "actions/missing-workflow-permissions",
+            "ghsa": null,
+            "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/4"
+          },
+          {
+            "sev": "medium",
+            "days": 469,
+            "pkg": "actions/missing-workflow-permissions",
+            "ghsa": null,
+            "url": "https://github.com/unrestrictedidentity/myclearme/security/code-scanning/3"
+          }
+        ]
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "unrestrictedidentity/subscription-payment-service",
+      "jira": "SP-4134,SP-4510",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 3,
+      "total": 3,
+      "ecosystems": [
+        "npm"
+      ],
+      "oldest": "2026-06-12T22:14:31Z",
+      "topPackages": [],
+      "sla": [
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 3,
+          "within": 3,
+          "breached": 0,
+          "worstDays": 103
+        }
+      ],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "secureidentity/airport-alaska-service",
+      "jira": "SP-4253",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "total": 2,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2025-10-29T20:40:30Z",
+      "topPackages": [],
+      "sla": [
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 2,
+          "within": 1,
+          "breached": 1,
+          "worstDays": 329
+        }
+      ],
+      "breaches": [
+        {
+          "sev": "low",
+          "days": 329,
+          "pkg": "org.xmlunit:xmlunit-core",
+          "ghsa": "GHSA-chfm-68vv-pvw5",
+          "url": "https://github.com/secureidentity/airport-alaska-service/security/dependabot/23"
+        }
+      ],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "secureidentity/united-service",
+      "jira": "SP-4252",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "total": 2,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2025-10-29T20:38:25Z",
+      "topPackages": [],
+      "sla": [
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 2,
+          "within": 0,
+          "breached": 2,
+          "worstDays": 329
+        }
+      ],
+      "breaches": [
+        {
+          "sev": "low",
+          "days": 329,
+          "pkg": "org.xmlunit:xmlunit-core",
+          "ghsa": "GHSA-chfm-68vv-pvw5",
+          "url": "https://github.com/secureidentity/united-service/security/dependabot/20"
+        },
+        {
+          "sev": "low",
+          "days": 329,
+          "pkg": "org.wiremock:wiremock",
+          "ghsa": "GHSA-pmxq-pj47-j8j4",
+          "url": "https://github.com/secureidentity/united-service/security/dependabot/12"
+        }
+      ],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 2,
+        "overSla": 2,
+        "worstDays": 343,
+        "active": 0,
+        "inactive": 1,
+        "unknown": 1,
+        "bypassed": 0,
+        "oldest": "2025-10-15T15:04:25Z",
+        "types": [
+          {
+            "name": "Amazon AWS Access Key ID",
+            "count": 1,
+            "active": 0,
+            "inactive": 1,
+            "unknown": 0
+          },
+          {
+            "name": "Amazon AWS Secret Access Key",
+            "count": 1,
+            "active": 0,
+            "inactive": 0,
+            "unknown": 1
+          }
+        ]
+      }
+    },
+    {
+      "repo": "unrestrictedidentity/billing-gateway-service",
+      "jira": "SP-4251,SP-4391,SP-4506",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "total": 2,
+      "ecosystems": [
+        "maven"
+      ],
+      "oldest": "2026-07-06T00:11:16Z",
+      "topPackages": [],
+      "sla": [
+        {
+          "key": "low",
+          "limit": 120,
+          "total": 2,
+          "within": 2,
+          "breached": 0,
+          "worstDays": 80
+        }
+      ],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 2,
+        "overSla": 2,
+        "worstDays": 371,
+        "active": 0,
+        "inactive": 1,
+        "unknown": 1,
+        "bypassed": 0,
+        "oldest": "2025-09-17T16:28:49Z",
+        "types": [
+          {
+            "name": "Stripe Test API Secret Key",
+            "count": 1,
+            "active": 0,
+            "inactive": 1,
+            "unknown": 0
+          },
+          {
+            "name": "Stripe Webhook Signing Secret",
+            "count": 1,
+            "active": 0,
+            "inactive": 0,
+            "unknown": 1
+          }
+        ]
+      }
+    },
+    {
+      "repo": "secureidentity/airport-hawaiian-service",
+      "jira": "SP-4255,SP-4503",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": [],
+      "sla": [],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 3,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 3,
+        "tools": [
+          "CodeQL"
+        ],
+        "oldest": "2025-09-30T16:52:50Z",
+        "topRules": [
+          {
+            "id": "java/insecure-trustmanager",
+            "sev": "high",
+            "count": 2
+          },
+          {
+            "id": "java/implicit-cast-in-compound-assignment",
+            "sev": "high",
+            "count": 1
+          }
+        ],
+        "sla": [
+          {
+            "key": "high",
+            "limit": 14,
+            "total": 3,
+            "within": 0,
+            "breached": 3,
+            "worstDays": 358
+          }
+        ],
+        "breaches": [
+          {
+            "sev": "high",
+            "days": 358,
+            "pkg": "java/implicit-cast-in-compound-assignment",
+            "ghsa": null,
+            "url": "https://github.com/secureidentity/airport-hawaiian-service/security/code-scanning/1"
+          },
+          {
+            "sev": "high",
+            "days": 296,
+            "pkg": "java/insecure-trustmanager",
+            "ghsa": null,
+            "url": "https://github.com/secureidentity/airport-hawaiian-service/security/code-scanning/3"
+          },
+          {
+            "sev": "high",
+            "days": 296,
+            "pkg": "java/insecure-trustmanager",
+            "ghsa": null,
+            "url": "https://github.com/secureidentity/airport-hawaiian-service/security/code-scanning/2"
+          }
+        ]
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "secureidentity/clear-care-ui",
+      "jira": "SP-4599",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": [],
+      "sla": [],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "never-run",
+        "note": "no analysis found",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    },
+    {
+      "repo": "secureidentity/delta-service",
+      "jira": "SP-4254",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": [],
+      "sla": [],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "quality": 0,
+        "total": 1,
+        "tools": [
+          "CodeQL"
+        ],
+        "oldest": "2025-10-06T22:47:22Z",
+        "topRules": [
+          {
+            "id": "java/unsafe-hostname-verification",
+            "sev": "medium",
+            "count": 1
+          }
+        ],
+        "sla": [
+          {
+            "key": "medium",
+            "limit": 90,
+            "total": 1,
+            "within": 0,
+            "breached": 1,
+            "worstDays": 352
+          }
+        ],
+        "breaches": [
+          {
+            "sev": "medium",
+            "days": 352,
+            "pkg": "java/unsafe-hostname-verification",
+            "ghsa": null,
+            "url": "https://github.com/secureidentity/delta-service/security/code-scanning/1"
+          }
+        ]
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 2,
+        "overSla": 2,
+        "worstDays": 362,
+        "active": 0,
+        "inactive": 1,
+        "unknown": 1,
+        "bypassed": 0,
+        "oldest": "2025-09-26T15:55:03Z",
+        "types": [
+          {
+            "name": "Amazon AWS Access Key ID",
+            "count": 1,
+            "active": 0,
+            "inactive": 1,
+            "unknown": 0
+          },
+          {
+            "name": "Amazon AWS Secret Access Key",
+            "count": 1,
+            "active": 0,
+            "inactive": 0,
+            "unknown": 1
+          }
+        ]
+      }
+    },
+    {
+      "repo": "secureidentity/obelisk-server",
+      "jira": "SP-4388,SP-4509",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": [],
+      "sla": [],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 39,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 39,
+        "tools": [
+          "CodeQL"
+        ],
+        "oldest": "2025-09-22T19:16:18Z",
+        "topRules": [
+          {
+            "id": "js/missing-rate-limiting",
+            "sev": "high",
+            "count": 39
+          }
+        ],
+        "sla": [
+          {
+            "key": "high",
+            "limit": 14,
+            "total": 39,
+            "within": 0,
+            "breached": 39,
+            "worstDays": 366
+          }
+        ],
+        "breaches": [
+          {
+            "sev": "high",
+            "days": 366,
+            "pkg": "js/missing-rate-limiting",
+            "ghsa": null,
+            "url": "https://github.com/secureidentity/obelisk-server/security/code-scanning/39"
+          },
+          {
+            "sev": "high",
+            "days": 366,
+            "pkg": "js/missing-rate-limiting",
+            "ghsa": null,
+            "url": "https://github.com/secureidentity/obelisk-server/security/code-scanning/38"
+          },
+          {
+            "sev": "high",
+            "days": 366,
+            "pkg": "js/missing-rate-limiting",
+            "ghsa": null,
+            "url": "https://github.com/secureidentity/obelisk-server/security/code-scanning/37"
+          },
+          {
+            "sev": "high",
+            "days": 366,
+            "pkg": "js/missing-rate-limiting",
+            "ghsa": null,
+            "url": "https://github.com/secureidentity/obelisk-server/security/code-scanning/36"
+          },
+          {
+            "sev": "high",
+            "days": 366,
+            "pkg": "js/missing-rate-limiting",
+            "ghsa": null,
+            "url": "https://github.com/secureidentity/obelisk-server/security/code-scanning/35"
+          }
+        ]
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 2,
+        "overSla": 2,
+        "worstDays": 1087,
+        "active": 0,
+        "inactive": 1,
+        "unknown": 1,
+        "bypassed": 0,
+        "oldest": "2023-10-02T14:57:18Z",
+        "types": [
+          {
+            "name": "Amazon AWS Access Key ID",
+            "count": 1,
+            "active": 0,
+            "inactive": 1,
+            "unknown": 0
+          },
+          {
+            "name": "Amazon AWS Secret Access Key",
+            "count": 1,
+            "active": 0,
+            "inactive": 0,
+            "unknown": 1
+          }
+        ]
+      }
+    },
+    {
+      "repo": "unrestrictedidentity/concierge-service",
+      "jira": "SP-4512",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "total": 0,
+      "ecosystems": [],
+      "oldest": null,
+      "topPackages": [],
+      "sla": [],
+      "breaches": [],
+      "breachesScored": [],
+      "code": {
+        "state": "ok",
+        "note": "",
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "quality": 0,
+        "total": 0,
+        "tools": [],
+        "oldest": null,
+        "topRules": [],
+        "sla": [],
+        "breaches": []
+      },
+      "secrets": {
+        "state": "ok",
+        "note": "",
+        "total": 0,
+        "overSla": 0,
+        "worstDays": null,
+        "active": 0,
+        "inactive": 0,
+        "unknown": 0,
+        "bypassed": 0,
+        "oldest": null,
+        "types": []
+      }
+    }
+  ]
+}
