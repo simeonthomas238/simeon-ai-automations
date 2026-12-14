@@ -106,7 +106,10 @@ are the pessimistic reading.
 **All three feeds carry the SLA** (user decision 2026-09-25, reversing 2026-09-24).
 Code scanning uses its own security severity against the same table; alerts with no
 security severity are CodeQL quality findings and are excluded. Secret scanning has no
-severity, so every open secret alert is held to the High limit. A repo's `sla`,
+severity, so every open secret alert is held to the High limit. Secret counts include
+GitHub's generic patterns (`password`, connection strings, private keys), which the API
+only returns when named in `secret_type`; the list matches cortex-automated-scorecard
+(commit `55f5b44`) so the frame agrees with the WBR scorecard. A repo's `sla`,
 `breaches` and `breachesScored` are rolled up over all three feeds combined.
 
 ### Two implementations, kept in sync

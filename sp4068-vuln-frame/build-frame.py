@@ -993,11 +993,12 @@ async function networkReachable() {
   }
 }
 
-async function pagedFetch(path, cred) {
+async function pagedFetch(path, cred, extraQuery) {
   var per = 100, page = 1, all = [];
   while (page <= 10) {
     var res = await fetch("https://api.github.com/" + path
-      + "?state=open&per_page=" + per + "&page=" + page,
+      + "?state=open&per_page=" + per + "&page=" + page
+      + (extraQuery ? "&" + extraQuery : ""),
       { headers: { Authorization: "Bearer " + cred, Accept: "application/vnd.github+json" } });
     if (!res.ok) {
       var m = "HTTP " + res.status;
@@ -1058,12 +1059,24 @@ async function codeFor(full, cred) {
   return out;
 }
 
+/* Mirrors GENERIC_SECRET_TYPES in fetch-vulns.sh. */
+var GENERIC_SECRET_TYPES = "azure_sql_connection_string,generic_private_key,http_basic_authentication_header,http_bearer_authentication_header,jdbc_connection_string,mongodb_connection_string,mysql_connection_string,openssh_private_key,password,pgp_private_key,postgres_connection_string,rsa_private_key,ssh_dsa_private_key,ssh_ec_private_key";
+
 async function secretsFor(full, cred) {
   var r = await pagedFetch("repos/" + full + "/secret-scanning/alerts", cred);
   if (!r.ok) {
     var e = {}; for (var k in SEC_EMPTY) e[k] = SEC_EMPTY[k];
     e.state = classifyState(r.error, "secret"); e.note = r.error; e.types = [];
     return e;
+  }
+  var g = await pagedFetch("repos/" + full + "/secret-scanning/alerts", cred,
+                           "secret_type=" + GENERIC_SECRET_TYPES);
+  if (g.ok) {
+    var seen = {};
+    r.items = r.items.concat(g.items).filter(function (a) {
+      if (seen[a.number]) return false;
+      seen[a.number] = 1; return true;
+    });
   }
   /* Only counts, type names and validity are lifted out — never a.secret. */
   var out = { state: "ok", note: "", total: r.items.length, active: 0, inactive: 0,
