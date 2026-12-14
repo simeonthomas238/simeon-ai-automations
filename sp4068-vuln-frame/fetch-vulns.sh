@@ -124,9 +124,17 @@ fetch_code() {
                           url:  .html_url })) }'
 }
 
+# GitHub returns only provider patterns unless generic ones are named in secret_type,
+# and has no wildcard. Same list as cortex-automated-scorecard, so counts match the WBR.
+GENERIC_SECRET_TYPES="azure_sql_connection_string,generic_private_key,http_basic_authentication_header,http_bearer_authentication_header,jdbc_connection_string,mongodb_connection_string,mysql_connection_string,openssh_private_key,password,pgp_private_key,postgres_connection_string,rsa_private_key,ssh_dsa_private_key,ssh_ec_private_key"
+
 fetch_secrets() {
-  local full="$1" json err state
+  local full="$1" json generic err state
   json=$(gh api --paginate "repos/$full/secret-scanning/alerts?state=open&per_page=100" 2>/dev/null)
+  if [ -n "$json" ] && [ "${json:0:1}" = "[" ]; then
+    generic=$(gh api --paginate "repos/$full/secret-scanning/alerts?state=open&per_page=100&secret_type=$GENERIC_SECRET_TYPES" 2>/dev/null)
+    [ "${generic:0:1}" = "[" ] && json="$json$generic"
+  fi
   if [ -z "$json" ] || [ "${json:0:1}" != "[" ]; then
     err=$(printf '%s' "$json" | jq -r '.message? // empty' 2>/dev/null)
     state=$(classify "$err" secret)
@@ -139,7 +147,7 @@ fetch_secrets() {
   # public frame, so only counts, type names and validity may leave here.
   # Secret alerts have no severity; they are held to the High SLA.
   printf '%s' "$json" | jq -s '
-    (add // []) as $a
+    (add // [] | unique_by(.number)) as $a
     | ($a | map(.validity // "unknown")) as $v
     | { state: "ok",
         note: "",
